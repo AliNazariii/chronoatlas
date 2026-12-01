@@ -1,0 +1,35 @@
+ChronoAtlas geographic data notices
+
+1. Historical Basemaps
+André Ourednik and contributors, including the credited ThinkQuest Team C006628.
+https://github.com/aourednik/historical-basemaps/tree/2bc211ee968eef5706857a171e68c199ae47c80f
+The GNU General Public License version 3 supplied upstream applies to the
+Historical Basemaps snapshots and their adaptations. See LICENSE-GPL-3.0.txt.
+ChronoAtlas adapted these files on 2026-12-02. It identified named map units,
+reviewed conflicting claims, repaired topology, simplified and normalized
+geometry and added display anchors and area estimates. The corresponding
+original geographic data and the transformation scripts are available in
+data/raw/ourednik and scripts/data in the ChronoAtlas source repository.
+
+2. CShapes 2.0
+Guy Schvitz, Seraina Rüegger, Luc Girardin, Lars-Erik Cederman, Nils
+Weidmann, and Kristian Skrede Gleditsch. 2022. “Mapping The International
+System, 1886–2017: The CShapes 2.0 Dataset.” Journal of Conflict Resolution
+66(1), 144–161. https://icr.ethz.ch/data/cshapes/
+Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+The same license applies to intervals.geojson, intervals.detail.geojson and
+CShapes-derived records in the search index, coverage tables and exports.
+ChronoAtlas joined GW-coded geometry and attribute releases, repaired and
+simplified boundaries, calculated display metadata and sampled each January 1.
+No endorsement by the authors is implied.
+
+3. Natural Earth
+Physical land, lakes and rivers are adapted from the public-domain Natural
+Earth vector data, release 5.1.2, 1:50m. https://www.naturalearthdata.com/
+https://www.naturalearthdata.com/about/terms-of-use/
+Natural Earth's topography represents modern physical geography.
+
+The source-specific licenses above apply to their respective records in mixed
+indexes and exports. Their inclusion in a shared catalog does not relicense
+the records. Source identifiers follow every territory feature.
