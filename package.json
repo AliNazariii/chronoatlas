@@ -1,0 +1,26 @@
+{
+  "name": "chronoatlas",
+  "version": "1.0.0",
+  "description": "A source-aware historical world atlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base=./",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/dm-sans": "^5.3.0",
+    "@turf/area": "^7.5.0",
+    "leaflet": "^1.9.4",
+    "lucide": "^1.85.0",
+    "polygon-clipping": "^0.15.7",
+    "rbush": "^4.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "vite": "^8.4.0"
+  }
+}
