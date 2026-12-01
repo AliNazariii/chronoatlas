@@ -20,3 +20,5 @@ The user's language update is implemented in the interface, layout, Gregorian da
 ## Release verification
 
 Local checks passed for all 14 model and content tests, seven Python geographic integration tests, the Persian dictionary reproducibility check, and eleven browser scenarios. Static output and screenshots were generated for the Persian interface. Publication is configured for the root of the gh-pages branch.
+
+The public Pages build succeeded. All eleven browser scenarios passed on the live site. A second performance pass addressed the cold arbitrary-point path observed on the network by issuing bounded concurrent archive reads. The [verification record](docs/VERIFICATION.md) separates local and public timings.

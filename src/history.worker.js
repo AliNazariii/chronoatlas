@@ -1,36 +1,52 @@
 import { atPoint, spatialIndex } from './model.js'
 import { annualRows, modernSpans } from './history.js'
+
 const indices = new Map()
-async function searchFile(base, file, point) {
-  if (!indices.has(file)) {
-    const response = await fetch(new URL(file, base))
-    if (!response.ok) throw new Error(file)
-    indices.set(file, spatialIndex((await response.json()).features))
-  }
-  return atPoint(indices.get(file), point)
-}
 let latest = 0
+
+function loadIndex(base, file) {
+  // A second click can reuse a download before the first query has finished.
+  if (!indices.has(file)) {
+    const pending = fetch(new URL(file, base))
+      .then(async response => {
+        if (!response.ok) throw new Error(file)
+        return spatialIndex((await response.json()).features)
+      })
+      .catch(error => {
+        indices.delete(file)
+        throw error
+      })
+    indices.set(file, pending)
+  }
+  return indices.get(file)
+}
+
 self.onmessage = async ({ data: { id, base, records, point } }) => {
   latest = id
-  try {
-    const rows = []
-    let intervals = []
-    for (const [file, dates] of Object.entries(
-      Object.groupBy(records, (rec) => rec.detailFile || rec.file),
-    )) {
+  const queue = Object.entries(Object.groupBy(records, rec => rec.detailFile || rec.file))
+  // Start the modern interval archive immediately, overlapping it with shorter reads.
+  queue.sort((a,b) => b[1].length-a[1].length)
+  const pending = queue.values()
+  const rows = []
+  let intervals = []
+  async function consume() {
+    for (const [file, dates] of pending) {
       if (latest !== id) return
-      const matches = await searchFile(base, file, point)
+      const index = await loadIndex(base, file)
+      if (latest !== id) return
+      const matches = atPoint(index, point)
       rows.push(...annualRows(matches, dates))
       if (dates[0].sourceId === 'cshapes') intervals = modernSpans(matches)
-      self.postMessage({ id, done: false, count: rows.length })
+      self.postMessage({id, done:false, count:rows.length})
     }
-    self.postMessage({
-      id,
-      done: true,
-      intervals,
-      rows: rows.sort((a, b) => a.year - b.year),
-    })
+  }
+  try {
+    await Promise.all(Array.from({length:Math.min(5,queue.length)},consume))
+    if (latest === id) self.postMessage({id,done:true,intervals,rows:rows.sort((a,b)=>a.year-b.year)})
   } catch {
-    self.postMessage({ id, error: true })
+    if (latest === id) {
+      latest = 0
+      self.postMessage({id,error:true})
+    }
   }
 }

@@ -38,3 +38,9 @@ Run `node scripts/benchmark.js http://127.0.0.1:49128/chronoatlas/` against the 
 ## Publication method
 
 The connected GitHub OAuth credential can publish repository branches. It lacks the separate permission to introduce Actions workflows. This edition uses native GitHub Pages branch publication and a fast-forward-only release script. The CI template is available in `docs/examples/pages.yml` for maintainers who choose workflow-based publication later.
+
+## Checks on GitHub Pages
+
+All eleven browser scenarios also passed at the public project URL. A five-context public measurement returned medians of **1.56 s** for readiness, **172 ms** for the next snapshot and **209 ms** for a prepared city history, with 2,194,472 encoded resource bytes observed by readiness. The benchmark includes network latency on the testing connection.
+
+A cold arbitrary-point scenario took about 15 s in the first public pass. Its sequential archive reads have been replaced with at most five concurrent reads and sharing of pending spatial-index requests. Older responses cannot replace a newer point selection. The prepared city path does not use this archive traversal.
