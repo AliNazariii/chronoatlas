@@ -23,7 +23,7 @@ export function periodLabel(year) {
 }
 export function datedFeatures(raw, record) {
   if (record.sourceId !== 'cshapes') return raw.features
-  const stamp = `${record.year}-01-01`
+  const stamp = record.date || `${record.year}-01-01`
   return raw.features.filter(({properties:p}) => p.validFrom <= stamp && stamp <= p.validTo)
 }
 export const normalize = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim()
@@ -77,4 +77,13 @@ export function compareFootprints(left,right) {
 }
 export function canCompare(leftYear,rightYear,left,right) {
   return Boolean(leftYear && rightYear && leftYear.sourceId === rightYear.sourceId && left.length && right.length && left[0].properties.id === right[0].properties.id)
+}
+
+export function parseModernDate(value) {
+  if(typeof value!=='string' || !/^\d{4}-\d{2}-\d{2}$/.test(value) || value<'1886-01-01' || value>'2019-12-31')return null
+  const d=new Date(value+'T00:00:00Z')
+  return Number.isNaN(d.valueOf()) || d.toISOString().slice(0,10)!==value?null:value
+}
+export function formatDate(iso){
+  return new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(iso+'T00:00:00Z'))
 }

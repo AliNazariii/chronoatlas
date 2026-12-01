@@ -24,7 +24,7 @@ export const shell = () => `
     <div id="swipe" hidden><div class="swipe-line"><button aria-label="Comparison divider. Use left and right arrow keys" id="swipe-grip" role="slider" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50">${icon('ArrowLeftRight',18)}</button></div></div>
     <div id="compare-tags" hidden></div>
     <button id="legend" data-action="legend">${icon('List',15)} Legend</button>
-    <div class="map-position" id="map-position"></div>
+    <button id="map-credit" data-action="sources" title="Map attribution and licenses"></button><div class="map-position" id="map-position"></div>
   </section>
   <aside id="inspector" aria-label="Field guide"><div class="field-heading"><span>${icon('BookOpen',17)} Field guide</span>${button('panel','PanelRightClose','Collapse field guide')}</div><div id="panel" tabindex="-1"></div></aside>
 </main>

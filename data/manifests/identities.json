@@ -1,0 +1,95 @@
+{
+  "roman-empire": [
+    "Roman Empire"
+  ],
+  "roman-republic": [
+    "Roman Republic"
+  ],
+  "eastern-roman-empire": [
+    "Eastern Roman Empire",
+    "Byzantine Empire"
+  ],
+  "western-roman-empire": [
+    "Western Roman Empire"
+  ],
+  "achaemenid-empire": [
+    "Achaemenid Empire",
+    "Achaemenid Persian Empire"
+  ],
+  "parthian-empire": [
+    "Parthian Empire",
+    "Parthia"
+  ],
+  "sasanian-empire": [
+    "Sasanian Empire",
+    "Sassanid Empire",
+    "Sassanian Empire",
+    "Sassanids"
+  ],
+  "ptolemaic-kingdom": [
+    "Ptolemaic Kingdom"
+  ],
+  "seleucid-kingdom": [
+    "Seleucid Kingdom",
+    "Seleucid Empire"
+  ],
+  "kushan-empire": [
+    "Kushan Empire"
+  ],
+  "han": [
+    "Han",
+    "Han Empire"
+  ],
+  "tang-empire": [
+    "Tang Empire"
+  ],
+  "mamluk-sultanate": [
+    "Mamluk Sultanate"
+  ],
+  "umayyad-caliphate": [
+    "Umayyad Caliphate"
+  ],
+  "abbasid-caliphate": [
+    "Abbasid Caliphate"
+  ],
+  "fatimid-caliphate": [
+    "Fatimid Caliphate"
+  ],
+  "mongol-empire": [
+    "Mongol Empire"
+  ],
+  "ilkhanate": [
+    "Ilkhanate"
+  ],
+  "ottoman-empire": [
+    "Ottoman Empire"
+  ],
+  "holy-roman-empire": [
+    "Holy Roman Empire"
+  ],
+  "inca-empire": [
+    "Inca Empire",
+    "Inka Empire"
+  ],
+  "aztec-empire": [
+    "Aztec Empire"
+  ],
+  "chagatai-khanate": [
+    "Chagatai Khanate"
+  ],
+  "golden-horde": [
+    "Khanate of the Golden Horde"
+  ],
+  "ming": [
+    "Ming",
+    "Ming Dynasty",
+    "Ming Empire",
+    "Ming Chinese Empire",
+    "Ming dynasty"
+  ],
+  "qing": [
+    "Qing",
+    "Qing Dynasty",
+    "Qing Empire"
+  ]
+}

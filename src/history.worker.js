@@ -1,4 +1,5 @@
-import {atPoint, spatialIndex, datedFeatures} from './model.js'
+import {atPoint, spatialIndex} from './model.js'
+import {annualRows,modernSpans} from './history.js'
 const indices = new Map()
 async function searchFile(base,file,point) {
   if (!indices.has(file)) {
@@ -12,16 +13,14 @@ let latest = 0
 self.onmessage = async ({data:{id,base,records,point}}) => {
   latest = id
   try {
-    const rows=[]
+    const rows=[];let intervals=[]
     for (const [file,dates] of Object.entries(Object.groupBy(records,rec=>rec.detailFile || rec.file))) {
       if (latest !== id) return
       const matches = await searchFile(base,file,point)
-      for (const record of dates) {
-        const properties = datedFeatures({features:matches},record).map(f => f.properties)
-        rows.push({year:record.year,sourceId:record.sourceId,observations:properties.map(p=>({id:p.id,name:p.name,kind:p.kind}))})
-      }
+      rows.push(...annualRows(matches,dates))
+      if(dates[0].sourceId==='cshapes')intervals=modernSpans(matches)
       self.postMessage({id,done:false,count:rows.length})
     }
-    self.postMessage({id,done:true,rows:rows.sort((a,b)=>a.year-b.year)})
+    self.postMessage({id,done:true,intervals,rows:rows.sort((a,b)=>a.year-b.year)})
   } catch { self.postMessage({id,error:true}) }
 }

@@ -1,0 +1,44 @@
+[
+  {
+    "names": [
+      "Parthian Empire",
+      "Parthia"
+    ],
+    "after": 224,
+    "reason": "The Sasanian defeat of the Parthian dynasty dates to 224 CE.",
+    "url": "https://www.metmuseum.org/de/toah/ht/05/wai"
+  },
+  {
+    "names": [
+      "Sasanian Empire",
+      "Sasanian dependencies"
+    ],
+    "after": 651,
+    "reason": "The Sasanian dynasty ended in the seventh century.",
+    "url": "https://www.metmuseum.org/it/essays/the-sasanian-empire-224-651-a-d"
+  },
+  {
+    "names": [
+      "Fatimid Caliphate"
+    ],
+    "after": 1171,
+    "reason": "The Fatimid dynasty ended in 1171.",
+    "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Islamic_Jewelry_in_The_Metropolitan_Museum_of_Art.pdf"
+  },
+  {
+    "names": [
+      "Mongol Empire"
+    ],
+    "before": 1206,
+    "reason": "The pan-Mongol election and foundation of the empire date to 1206.",
+    "url": "https://www.nm.cz/en/about-us/news/chinggis-khan-and-his-world-a-unique-exhibition-at-the-national-museum-of-the-czech-republic"
+  },
+  {
+    "names": [
+      "Inca Empire"
+    ],
+    "after": 1572,
+    "reason": "The last independent Inca ruler was executed in 1572.",
+    "url": "https://www.metmuseum.org/toah/ht/08/sanc.html"
+  }
+]
