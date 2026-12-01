@@ -1,0 +1,2826 @@
+{
+  "retrieved": "2026-12-02",
+  "license": "CC0-1.0",
+  "labels": {
+    "Abbasid Caliphate": {
+      "fa": "خلافت عباسی",
+      "item": "Q12536"
+    },
+    "Abidjan": {
+      "fa": "آبیجان",
+      "item": "Q1515"
+    },
+    "Aboriginal Tasmanians": {
+      "fa": "بومیان تاسمانی",
+      "item": "Q265730"
+    },
+    "Abu Dhabi": {
+      "fa": "ابوظبی",
+      "item": "Q1519"
+    },
+    "Abuja": {
+      "fa": "آبوجا",
+      "item": "Q3787"
+    },
+    "Accra": {
+      "fa": "آکرا",
+      "item": "Q3761"
+    },
+    "Aceh": {
+      "fa": "آچه",
+      "item": "Q1823"
+    },
+    "Achaemenid Empire": {
+      "fa": "شاهنشاهی هخامنشی",
+      "item": "Q389688"
+    },
+    "Aché": {
+      "fa": "آچی",
+      "item": "Q341265"
+    },
+    "Addis Ababa": {
+      "fa": "آدیس آبابا",
+      "item": "Q3624"
+    },
+    "Adelaide": {
+      "fa": "آدلاید",
+      "item": "Q5112"
+    },
+    "Aden": {
+      "fa": "عدن",
+      "item": "Q131694"
+    },
+    "Afghanistan": {
+      "fa": "افغانستان",
+      "item": "Q889"
+    },
+    "Alans": {
+      "fa": "الانان",
+      "item": "Q178054"
+    },
+    "Alaska": {
+      "fa": "آلاسکا",
+      "item": "Q797"
+    },
+    "Albania": {
+      "fa": "آلبانی",
+      "item": "Q222"
+    },
+    "Algeria": {
+      "fa": "الجزایر",
+      "item": "Q262"
+    },
+    "Algiers": {
+      "fa": "الجزیره",
+      "item": "Q3561"
+    },
+    "Almaty": {
+      "fa": "آلماآتی",
+      "item": "Q35493"
+    },
+    "Almohad Caliphate": {
+      "fa": "موحدون",
+      "item": "Q199688"
+    },
+    "Almoravid dynasty": {
+      "fa": "مرابطان",
+      "item": "Q75613"
+    },
+    "Ambur": {
+      "fa": "امبور",
+      "item": "Q584854"
+    },
+    "American Samoa": {
+      "fa": "ساموآی آمریکا",
+      "item": "Q16641"
+    },
+    "Amman": {
+      "fa": "امان",
+      "item": "Q3805"
+    },
+    "Amsterdam": {
+      "fa": "آمستردام",
+      "item": "Q727"
+    },
+    "Angevin Empire": {
+      "fa": "امپراتوری آنژوین",
+      "item": "Q538677"
+    },
+    "Anglo-Saxons": {
+      "fa": "آنگلوساکسون",
+      "item": "Q32768"
+    },
+    "Angola": {
+      "fa": "آنگولا",
+      "item": "Q916"
+    },
+    "Anguilla": {
+      "fa": "آنگویلا",
+      "item": "Q25228"
+    },
+    "Anhalt": {
+      "fa": "دوک‌نشین آنهالت",
+      "item": "Q155578"
+    },
+    "Ankara": {
+      "fa": "آنکارا",
+      "item": "Q3640"
+    },
+    "Antananarivo": {
+      "fa": "آنتاناناریوو",
+      "item": "Q3915"
+    },
+    "Antigua and Barbuda": {
+      "fa": "آنتیگوا و باربودا",
+      "item": "Q781"
+    },
+    "Apache": {
+      "fa": "آپاچی",
+      "item": "Q102090"
+    },
+    "Arabs": {
+      "fa": "مردم عرب",
+      "item": "Q35323"
+    },
+    "Arakan": {
+      "fa": "آراکان",
+      "item": "Q40632742"
+    },
+    "Arameans": {
+      "fa": "آرامی‌ها",
+      "item": "Q175064"
+    },
+    "Argentina": {
+      "fa": "آرژانتین",
+      "item": "Q414"
+    },
+    "Arikara": {
+      "fa": "آریکارا",
+      "item": "Q1256681"
+    },
+    "Armenia": {
+      "fa": "ارمنستان",
+      "item": "Q399"
+    },
+    "Ashgabat": {
+      "fa": "عشق‌آباد",
+      "item": "Q23438"
+    },
+    "Asmara": {
+      "fa": "اسمره",
+      "item": "Q3642"
+    },
+    "Assab": {
+      "fa": "عصب",
+      "item": "Q738496"
+    },
+    "Assyria": {
+      "fa": "آشوریه",
+      "item": "Q41137"
+    },
+    "Astana": {
+      "fa": "آستانه",
+      "item": "Q1520"
+    },
+    "Astrakhan Khanate": {
+      "fa": "خانات آستراخان",
+      "item": "Q210163"
+    },
+    "Asturias": {
+      "fa": "آستوریاس",
+      "item": "Q3934"
+    },
+    "Athens": {
+      "fa": "آتن",
+      "item": "Q1524"
+    },
+    "Atropatene": {
+      "fa": "آتورپاتکان",
+      "item": "Q260437"
+    },
+    "Australia": {
+      "fa": "استرالیا",
+      "item": "Q408"
+    },
+    "Austria": {
+      "fa": "اتریش",
+      "item": "Q40"
+    },
+    "Austria-Hungary": {
+      "fa": "اتریش-مجارستان",
+      "item": "Q28513"
+    },
+    "Austrian Empire": {
+      "fa": "امپراتوری اتریش",
+      "item": "Q131964"
+    },
+    "Austrian Netherlands": {
+      "fa": "هلند اتریش",
+      "item": "Q700283"
+    },
+    "Axum": {
+      "fa": "اکسوم",
+      "item": "Q5832"
+    },
+    "Azerbaijan": {
+      "fa": "جمهوری آذربایجان",
+      "item": "Q227"
+    },
+    "Aztec Empire": {
+      "fa": "امپراتوری آزتک",
+      "item": "Q2608489"
+    },
+    "Babylonia": {
+      "fa": "تمدن بابل",
+      "item": "Q47690"
+    },
+    "Bactria": {
+      "fa": "باختر",
+      "item": "Q132646"
+    },
+    "Baden": {
+      "fa": "بادن",
+      "item": "Q6877935"
+    },
+    "Bagan": {
+      "fa": "باگان",
+      "item": "Q29317"
+    },
+    "Baghdad": {
+      "fa": "بغداد",
+      "item": "Q1530"
+    },
+    "Bahawalpur": {
+      "fa": "بهاولپور، پاکستان",
+      "item": "Q318156"
+    },
+    "Bahrain": {
+      "fa": "بحرین",
+      "item": "Q398"
+    },
+    "Baku": {
+      "fa": "باکو",
+      "item": "Q9248"
+    },
+    "Balts": {
+      "fa": "بالت‌ها",
+      "item": "Q207761"
+    },
+    "Bamako": {
+      "fa": "باماکو",
+      "item": "Q3703"
+    },
+    "Banawá": {
+      "fa": "مردم باناوا",
+      "item": "Q56875"
+    },
+    "Bandar Seri Begawan": {
+      "fa": "بندر سری بگاوان",
+      "item": "Q9279"
+    },
+    "Bangkok": {
+      "fa": "بانکوک",
+      "item": "Q1861"
+    },
+    "Bangladesh": {
+      "fa": "بنگلادش",
+      "item": "Q902"
+    },
+    "Bangui": {
+      "fa": "بانگوئی",
+      "item": "Q3832"
+    },
+    "Banjul": {
+      "fa": "بانجول",
+      "item": "Q3726"
+    },
+    "Bantu peoples": {
+      "fa": "بانتو",
+      "item": "Q173371"
+    },
+    "Barbados": {
+      "fa": "باربادوس",
+      "item": "Q244"
+    },
+    "Barghawata": {
+      "fa": "برغواطه",
+      "item": "Q808139"
+    },
+    "Bashkirs": {
+      "fa": "باشقیر",
+      "item": "Q485348"
+    },
+    "Basques": {
+      "fa": "باسک‌ها",
+      "item": "Q126756"
+    },
+    "Basse-Terre": {
+      "fa": "باس-تر",
+      "item": "Q167024"
+    },
+    "Basutoland": {
+      "fa": "باسوتولند",
+      "item": "Q2340665"
+    },
+    "Batavian Republic": {
+      "fa": "جمهوری باتاو",
+      "item": "Q188553"
+    },
+    "Bavaria": {
+      "fa": "بایرن",
+      "item": "Q980"
+    },
+    "Beijing": {
+      "fa": "پکن",
+      "item": "Q956"
+    },
+    "Beirut": {
+      "fa": "بیروت",
+      "item": "Q3820"
+    },
+    "Beja people": {
+      "fa": "مردم بجه",
+      "item": "Q813961"
+    },
+    "Belgium": {
+      "fa": "بلژیک",
+      "item": "Q31"
+    },
+    "Belgrade": {
+      "fa": "بلگراد",
+      "item": "Q3711"
+    },
+    "Belize": {
+      "fa": "بلیز",
+      "item": "Q242"
+    },
+    "Belize City": {
+      "fa": "بلیز سیتی",
+      "item": "Q108223"
+    },
+    "Belmopan": {
+      "fa": "بلموپان",
+      "item": "Q3043"
+    },
+    "Bengal": {
+      "fa": "بنگال",
+      "item": "Q80338"
+    },
+    "Benin": {
+      "fa": "بنین",
+      "item": "Q962"
+    },
+    "Berbera": {
+      "fa": "بربیرا",
+      "item": "Q191718"
+    },
+    "Berbers": {
+      "fa": "قوم بربر",
+      "item": "Q45315"
+    },
+    "Berlin": {
+      "fa": "برلین",
+      "item": "Q64"
+    },
+    "Bern": {
+      "fa": "برن",
+      "item": "Q70"
+    },
+    "Bhutan": {
+      "fa": "بوتان",
+      "item": "Q917"
+    },
+    "Bidar": {
+      "fa": "بیدر",
+      "item": "Q461922"
+    },
+    "Bijapur": {
+      "fa": "بیجاپور",
+      "item": "Q3636023"
+    },
+    "Bishkek": {
+      "fa": "بیشکک",
+      "item": "Q9361"
+    },
+    "Bissau": {
+      "fa": "بیسائو",
+      "item": "Q3739"
+    },
+    "Bithynia": {
+      "fa": "بیتینی",
+      "item": "Q373189"
+    },
+    "Bloemfontein": {
+      "fa": "بلومفونتن",
+      "item": "Q37701"
+    },
+    "Blue Horde": {
+      "fa": "اردوی آبی",
+      "item": "Q644979"
+    },
+    "Bolivia": {
+      "fa": "بولیوی",
+      "item": "Q750"
+    },
+    "Bonn": {
+      "fa": "بن",
+      "item": "Q586"
+    },
+    "Bosporan Kingdom": {
+      "fa": "پادشاهی بسفور",
+      "item": "Q321371"
+    },
+    "Botswana": {
+      "fa": "بوتسوانا",
+      "item": "Q963"
+    },
+    "Brandenburg": {
+      "fa": "براندنبورگ",
+      "item": "Q1208"
+    },
+    "Bratislava": {
+      "fa": "براتیسلاوا",
+      "item": "Q1780"
+    },
+    "Brazil": {
+      "fa": "برزیل",
+      "item": "Q155"
+    },
+    "Brazzaville": {
+      "fa": "برازاویل",
+      "item": "Q3844"
+    },
+    "Bremen": {
+      "fa": "برمن",
+      "item": "Q24879"
+    },
+    "Bridgetown": {
+      "fa": "بریج‌تاون",
+      "item": "Q36168"
+    },
+    "Brisbane": {
+      "fa": "بریزبن",
+      "item": "Q34932"
+    },
+    "British Guiana": {
+      "fa": "گویان بریتانیا",
+      "item": "Q918126"
+    },
+    "British Raj": {
+      "fa": "راج انگلیس",
+      "item": "Q129286"
+    },
+    "Brunei": {
+      "fa": "برونئی",
+      "item": "Q921"
+    },
+    "Brussels": {
+      "fa": "بروکسل",
+      "item": "Q240"
+    },
+    "Bucharest": {
+      "fa": "بخارست",
+      "item": "Q19660"
+    },
+    "Budapest": {
+      "fa": "بوداپست",
+      "item": "Q1781"
+    },
+    "Buea": {
+      "fa": "بوئا",
+      "item": "Q312209"
+    },
+    "Buenos Aires": {
+      "fa": "بوئنوس آیرس",
+      "item": "Q1486"
+    },
+    "Buganda": {
+      "fa": "بوگاندا",
+      "item": "Q473748"
+    },
+    "Bujumbura": {
+      "fa": "بوجومبورا",
+      "item": "Q3854"
+    },
+    "Bukhara": {
+      "fa": "بخارا",
+      "item": "Q5764"
+    },
+    "Bulgaria": {
+      "fa": "بلغارستان",
+      "item": "Q219"
+    },
+    "Bulgars": {
+      "fa": "بلغارها",
+      "item": "Q110117"
+    },
+    "Burgundians": {
+      "fa": "بورگوندی‌ها",
+      "item": "Q150412"
+    },
+    "Burundi": {
+      "fa": "بوروندی",
+      "item": "Q967"
+    },
+    "Buyid dynasty": {
+      "fa": "آل بویه",
+      "item": "Q273874"
+    },
+    "Byzantine Empire": {
+      "fa": "امپراتوری بیزانس",
+      "item": "Q12544"
+    },
+    "Caddo": {
+      "fa": "قبیله کادو",
+      "item": "Q35170"
+    },
+    "Cairo": {
+      "fa": "قاهره",
+      "item": "Q85"
+    },
+    "Calabar": {
+      "fa": "کالابار",
+      "item": "Q844091"
+    },
+    "Caliphate of Córdoba": {
+      "fa": "خلافت قرطبه",
+      "item": "Q171740"
+    },
+    "Cambodia": {
+      "fa": "کامبوج",
+      "item": "Q424"
+    },
+    "Cameroon": {
+      "fa": "کامرون",
+      "item": "Q1009"
+    },
+    "Canaan": {
+      "fa": "کنعان",
+      "item": "Q163329"
+    },
+    "Canada": {
+      "fa": "کانادا",
+      "item": "Q16"
+    },
+    "Canberra": {
+      "fa": "کانبرا",
+      "item": "Q3114"
+    },
+    "Cape Colony": {
+      "fa": "مستعمره کیپ",
+      "item": "Q370736"
+    },
+    "Cape Town": {
+      "fa": "کیپ‌تاون",
+      "item": "Q5465"
+    },
+    "Cape Verde": {
+      "fa": "کیپ ورد",
+      "item": "Q1011"
+    },
+    "Cappadocia": {
+      "fa": "کاپادوکیه",
+      "item": "Q217265"
+    },
+    "Caracas": {
+      "fa": "کاراکاس",
+      "item": "Q1533"
+    },
+    "Carolingian Empire": {
+      "fa": "امپراتوری کارولنژی",
+      "item": "Q31929"
+    },
+    "Carthage": {
+      "fa": "کارتاژ",
+      "item": "Q6343"
+    },
+    "Caucasian Albania": {
+      "fa": "آلبانیای قفقاز",
+      "item": "Q177076"
+    },
+    "Cayenne": {
+      "fa": "کاین",
+      "item": "Q44401"
+    },
+    "Celtiberians": {
+      "fa": "زبان سلتیبری",
+      "item": "Q5011445"
+    },
+    "Celts": {
+      "fa": "سلت‌ها",
+      "item": "Q35966"
+    },
+    "Central African Republic": {
+      "fa": "جمهوری آفریقای مرکزی",
+      "item": "Q929"
+    },
+    "Cetinje": {
+      "fa": "ستینیه",
+      "item": "Q173338"
+    },
+    "Chad": {
+      "fa": "چاد",
+      "item": "Q657"
+    },
+    "Chagatai Khanate": {
+      "fa": "خانات چغتای",
+      "item": "Q487829"
+    },
+    "Cherokee": {
+      "fa": "چروکی",
+      "item": "Q105405"
+    },
+    "Cheyenne": {
+      "fa": "شاین",
+      "item": "Q322951"
+    },
+    "Chile": {
+      "fa": "شیلی",
+      "item": "Q298"
+    },
+    "China": {
+      "fa": "جمهوری خلق چین",
+      "item": "Q148"
+    },
+    "Chiquitano": {
+      "fa": "چیکیتانو",
+      "item": "Q3312501"
+    },
+    "Choctaw": {
+      "fa": "چاکتاو",
+      "item": "Q324516"
+    },
+    "Colchis": {
+      "fa": "کولخیس",
+      "item": "Q183150"
+    },
+    "Colombia": {
+      "fa": "کلمبیا",
+      "item": "Q739"
+    },
+    "Colombo": {
+      "fa": "کلمبو",
+      "item": "Q35381"
+    },
+    "Comanche": {
+      "fa": "کومانچی",
+      "item": "Q117133"
+    },
+    "Comoros": {
+      "fa": "مجمع‌الجزایر قمر",
+      "item": "Q970"
+    },
+    "Conakry": {
+      "fa": "کوناکری",
+      "item": "Q3733"
+    },
+    "Copenhagen": {
+      "fa": "کپنهاگ",
+      "item": "Q1748"
+    },
+    "Corsica": {
+      "fa": "کُرس",
+      "item": "Q14112"
+    },
+    "Costa Rica": {
+      "fa": "کاستاریکا",
+      "item": "Q800"
+    },
+    "Cotonou": {
+      "fa": "کوتونو",
+      "item": "Q43595"
+    },
+    "Crete": {
+      "fa": "کرت",
+      "item": "Q34374"
+    },
+    "Crimean Khanate": {
+      "fa": "خانات کریمه",
+      "item": "Q160440"
+    },
+    "Croatia": {
+      "fa": "کرواسی",
+      "item": "Q224"
+    },
+    "Cuba": {
+      "fa": "کوبا",
+      "item": "Q241"
+    },
+    "Cuxhaven": {
+      "fa": "کوکسهاون",
+      "item": "Q4197"
+    },
+    "Cyprus": {
+      "fa": "قبرس",
+      "item": "Q229"
+    },
+    "Cyrenaica": {
+      "fa": "برقه",
+      "item": "Q165198"
+    },
+    "Czech Republic": {
+      "fa": "جمهوری چک",
+      "item": "Q213"
+    },
+    "Czechoslovakia": {
+      "fa": "چکسلواکی",
+      "item": "Q33946"
+    },
+    "Czechs": {
+      "fa": "مردم چک",
+      "item": "Q170217"
+    },
+    "Dacia": {
+      "fa": "داکیه",
+      "item": "Q173082"
+    },
+    "Dacians": {
+      "fa": "داس‌ها",
+      "item": "Q212853"
+    },
+    "Dahomey": {
+      "fa": "داهومی",
+      "item": "Q468814"
+    },
+    "Dakar": {
+      "fa": "داکار",
+      "item": "Q3718"
+    },
+    "Damascus": {
+      "fa": "دمشق",
+      "item": "Q3766"
+    },
+    "Darfur": {
+      "fa": "دارفور",
+      "item": "Q46733"
+    },
+    "Delaware": {
+      "fa": "دلاویر",
+      "item": "Q1393"
+    },
+    "Denmark": {
+      "fa": "دانمارک",
+      "item": "Q35"
+    },
+    "Derbent": {
+      "fa": "دربند",
+      "item": "Q131416"
+    },
+    "Dhaka": {
+      "fa": "داکا",
+      "item": "Q1354"
+    },
+    "Dili": {
+      "fa": "دیلی",
+      "item": "Q9310"
+    },
+    "Djibouti": {
+      "fa": "جیبوتی",
+      "item": "Q977"
+    },
+    "Dodoma": {
+      "fa": "دودوما",
+      "item": "Q3866"
+    },
+    "Doha": {
+      "fa": "دوحه",
+      "item": "Q3861"
+    },
+    "Dominica": {
+      "fa": "دومینیکا",
+      "item": "Q784"
+    },
+    "Dominican Republic": {
+      "fa": "جمهوری دومینیکن",
+      "item": "Q786"
+    },
+    "Dublin": {
+      "fa": "دوبلین",
+      "item": "Q1761"
+    },
+    "Duchy of Benevento": {
+      "fa": "دوک‌نشین بنونتو",
+      "item": "Q267816"
+    },
+    "Duchy of Swabia": {
+      "fa": "دوک‌نشین شوابن",
+      "item": "Q693980"
+    },
+    "Dushanbe": {
+      "fa": "دوشنبه",
+      "item": "Q9365"
+    },
+    "Dutch East Indies": {
+      "fa": "هند شرقی هلند",
+      "item": "Q188161"
+    },
+    "Dutch Republic": {
+      "fa": "جمهوری هلند",
+      "item": "Q170072"
+    },
+    "East Berlin": {
+      "fa": "برلین شرقی",
+      "item": "Q56037"
+    },
+    "East Francia": {
+      "fa": "فرانک خاوری",
+      "item": "Q153080"
+    },
+    "East Java": {
+      "fa": "جاوه شرقی",
+      "item": "Q3586"
+    },
+    "East Jerusalem": {
+      "fa": "بیت‌المقدس شرقی",
+      "item": "Q212938"
+    },
+    "Ecuador": {
+      "fa": "اکوادور",
+      "item": "Q736"
+    },
+    "Egypt": {
+      "fa": "مصر",
+      "item": "Q79"
+    },
+    "El Salvador": {
+      "fa": "السالوادور",
+      "item": "Q792"
+    },
+    "Elam": {
+      "fa": "تمدن ایلام",
+      "item": "Q128904"
+    },
+    "Enets": {
+      "fa": "انتس‌ها",
+      "item": "Q1141752"
+    },
+    "England": {
+      "fa": "انگلستان",
+      "item": "Q21"
+    },
+    "Equatorial Guinea": {
+      "fa": "گینه استوایی",
+      "item": "Q983"
+    },
+    "Eritrea": {
+      "fa": "اریتره",
+      "item": "Q986"
+    },
+    "Essex": {
+      "fa": "اسکس",
+      "item": "Q23240"
+    },
+    "Estonia": {
+      "fa": "استونی",
+      "item": "Q191"
+    },
+    "Ethiopia": {
+      "fa": "اتیوپی",
+      "item": "Q115"
+    },
+    "Fatimid Caliphate": {
+      "fa": "خلفای فاطمی",
+      "item": "Q160307"
+    },
+    "Federated Malay States": {
+      "fa": "ایالات فدرال مالایا",
+      "item": "Q1400154"
+    },
+    "Federation of South Arabia": {
+      "fa": "اتحاد جنوب عربی",
+      "item": "Q834486"
+    },
+    "Fiji": {
+      "fa": "فیجی",
+      "item": "Q712"
+    },
+    "Finland": {
+      "fa": "فنلاند",
+      "item": "Q33"
+    },
+    "Finns": {
+      "fa": "ضرب‌المثل‌های فنلاندی",
+      "item": "Q170284"
+    },
+    "Finschhafen": {
+      "fa": "فینشهافن",
+      "item": "Q15217719"
+    },
+    "Florence": {
+      "fa": "فلورانس",
+      "item": "Q2044"
+    },
+    "Florida": {
+      "fa": "فلوریدا",
+      "item": "Q812"
+    },
+    "Fort-de-France": {
+      "fa": "فور-دو-فرانس",
+      "item": "Q81621"
+    },
+    "France": {
+      "fa": "فرانسه",
+      "item": "Q142"
+    },
+    "Franche-Comté": {
+      "fa": "فرانش-کنته",
+      "item": "Q16394"
+    },
+    "Franks": {
+      "fa": "فرانک",
+      "item": "Q43482"
+    },
+    "Freetown": {
+      "fa": "فری‌تاون",
+      "item": "Q3780"
+    },
+    "French Guiana": {
+      "fa": "گویان فرانسه",
+      "item": "Q3769"
+    },
+    "French Indochina": {
+      "fa": "هندوچین فرانسوی",
+      "item": "Q185682"
+    },
+    "French Polynesia": {
+      "fa": "پلی‌نزی فرانسه",
+      "item": "Q30971"
+    },
+    "French West Africa": {
+      "fa": "آفریقای غربی فرانسه",
+      "item": "Q210682"
+    },
+    "Frisians": {
+      "fa": "فریسی‌ها",
+      "item": "Q106416"
+    },
+    "Gabon": {
+      "fa": "گابن",
+      "item": "Q1000"
+    },
+    "Gaborone": {
+      "fa": "گابورون",
+      "item": "Q3919"
+    },
+    "Geneva": {
+      "fa": "ژنو",
+      "item": "Q71"
+    },
+    "Genoa": {
+      "fa": "جنوا",
+      "item": "Q1449"
+    },
+    "Gepids": {
+      "fa": "ژپید",
+      "item": "Q201706"
+    },
+    "Germany": {
+      "fa": "آلمان",
+      "item": "Q183"
+    },
+    "Ghana": {
+      "fa": "غنا",
+      "item": "Q117"
+    },
+    "Gilgit": {
+      "fa": "گلگت",
+      "item": "Q609024"
+    },
+    "Goa": {
+      "fa": "گوا",
+      "item": "Q1171"
+    },
+    "Golconda": {
+      "fa": "گلکنده",
+      "item": "Q4141623"
+    },
+    "Golden Horde": {
+      "fa": "اردوی زرین",
+      "item": "Q79965"
+    },
+    "Gondwana": {
+      "fa": "گوندوانا",
+      "item": "Q80583"
+    },
+    "Gooty": {
+      "fa": "گوتی",
+      "item": "Q950921"
+    },
+    "Goryeo": {
+      "fa": "گوریو",
+      "item": "Q28208"
+    },
+    "Goths": {
+      "fa": "گوت‌ها",
+      "item": "Q42193"
+    },
+    "Granada": {
+      "fa": "گرانادا",
+      "item": "Q8810"
+    },
+    "Grand Duchy of Hesse": {
+      "fa": "دوک‌نشین هسن",
+      "item": "Q20135"
+    },
+    "Great Britain": {
+      "fa": "بریتانیای کبیر",
+      "item": "Q23666"
+    },
+    "Great Zimbabwe": {
+      "fa": "زیمبابوه بزرگ",
+      "item": "Q209217"
+    },
+    "Greece": {
+      "fa": "یونان",
+      "item": "Q41"
+    },
+    "Greenland": {
+      "fa": "گرینلند",
+      "item": "Q223"
+    },
+    "Grenada": {
+      "fa": "گرنادا",
+      "item": "Q769"
+    },
+    "Guadeloupe": {
+      "fa": "جزیره گوادلوپ",
+      "item": "Q17012"
+    },
+    "Guanches": {
+      "fa": "گوانچه",
+      "item": "Q219995"
+    },
+    "Guatemala": {
+      "fa": "گواتمالا",
+      "item": "Q774"
+    },
+    "Guatemala City": {
+      "fa": "گواتمالاسیتی",
+      "item": "Q1555"
+    },
+    "Guinea": {
+      "fa": "گینه",
+      "item": "Q1006"
+    },
+    "Guinea-Bissau": {
+      "fa": "گینه بیسائو",
+      "item": "Q1007"
+    },
+    "Gujarat": {
+      "fa": "گجرات",
+      "item": "Q1061"
+    },
+    "Gupta Empire": {
+      "fa": "امپراتوری گوپتا",
+      "item": "Q11774"
+    },
+    "Guyana": {
+      "fa": "گویان",
+      "item": "Q734"
+    },
+    "Göktürks": {
+      "fa": "گوک‌ترک‌ها",
+      "item": "Q205466"
+    },
+    "Habsburg Netherlands": {
+      "fa": "هلند هابسبورگ",
+      "item": "Q1031430"
+    },
+    "Haida Gwaii": {
+      "fa": "هایدا گوای",
+      "item": "Q210907"
+    },
+    "Hainan": {
+      "fa": "هاینان",
+      "item": "Q42200"
+    },
+    "Haiti": {
+      "fa": "هائیتی",
+      "item": "Q790"
+    },
+    "Hallstatt culture": {
+      "fa": "فرهنگ هالشتات",
+      "item": "Q202165"
+    },
+    "Hamburg": {
+      "fa": "هامبورگ",
+      "item": "Q1055"
+    },
+    "Hanoi": {
+      "fa": "هانوی",
+      "item": "Q1858"
+    },
+    "Hanover": {
+      "fa": "هانوفر",
+      "item": "Q1715"
+    },
+    "Harare": {
+      "fa": "هراره",
+      "item": "Q3921"
+    },
+    "Havana": {
+      "fa": "هاوانا",
+      "item": "Q1563"
+    },
+    "Hawaii": {
+      "fa": "هاوائی",
+      "item": "Q782"
+    },
+    "Hejaz": {
+      "fa": "حجاز",
+      "item": "Q169977"
+    },
+    "Helsinki": {
+      "fa": "هلسینکی",
+      "item": "Q1757"
+    },
+    "Helvetic Republic": {
+      "fa": "جمهوری هلوتیک",
+      "item": "Q206696"
+    },
+    "Heruli": {
+      "fa": "هرولی",
+      "item": "Q220643"
+    },
+    "Herzegovina": {
+      "fa": "هرزگوین",
+      "item": "Q189863"
+    },
+    "Hindu Shahis": {
+      "fa": "شاهی هندو",
+      "item": "Q4955540"
+    },
+    "Hittites": {
+      "fa": "هیتی‌ها",
+      "item": "Q5406"
+    },
+    "Hobart": {
+      "fa": "هوبارت",
+      "item": "Q40191"
+    },
+    "Holstein": {
+      "fa": "هولشتاین",
+      "item": "Q111224"
+    },
+    "Holy Roman Empire": {
+      "fa": "امپراتوری مقدس روم",
+      "item": "Q12548"
+    },
+    "Honduras": {
+      "fa": "هندوراس",
+      "item": "Q783"
+    },
+    "Hong Kong": {
+      "fa": "هنگ کنگ",
+      "item": "Q8646"
+    },
+    "Honiara": {
+      "fa": "هونیارا",
+      "item": "Q40921"
+    },
+    "Honolulu": {
+      "fa": "هونولولو",
+      "item": "Q18094"
+    },
+    "Hopi": {
+      "fa": "هوپی",
+      "item": "Q117255"
+    },
+    "Hungary": {
+      "fa": "مجارستان",
+      "item": "Q28"
+    },
+    "Hunkpapa": {
+      "fa": "هانک‌پاپا",
+      "item": "Q1520094"
+    },
+    "Huns": {
+      "fa": "هون",
+      "item": "Q45813"
+    },
+    "Ibadan": {
+      "fa": "ابادان",
+      "item": "Q183298"
+    },
+    "Iceland": {
+      "fa": "ایسلند",
+      "item": "Q189"
+    },
+    "Ilkhanate": {
+      "fa": "ایلخانان",
+      "item": "Q178084"
+    },
+    "Illyrians": {
+      "fa": "ایلیری‌ها",
+      "item": "Q146715"
+    },
+    "Inca Empire": {
+      "fa": "امپراتوری اینکا",
+      "item": "Q28573"
+    },
+    "India": {
+      "fa": "هند",
+      "item": "Q668"
+    },
+    "Indonesia": {
+      "fa": "اندونزی",
+      "item": "Q252"
+    },
+    "Innu": {
+      "fa": "مونتاگنایس",
+      "item": "Q497568"
+    },
+    "Inuit": {
+      "fa": "اینوئیت",
+      "item": "Q189975"
+    },
+    "Iraq": {
+      "fa": "عراق",
+      "item": "Q796"
+    },
+    "Ireland": {
+      "fa": "جزیره ایرلند",
+      "item": "Q22890"
+    },
+    "Islamabad": {
+      "fa": "اسلام‌آباد",
+      "item": "Q1362"
+    },
+    "Israel": {
+      "fa": "اسرائیل",
+      "item": "Q801"
+    },
+    "Istanbul": {
+      "fa": "استانبول",
+      "item": "Q406"
+    },
+    "Italian Somaliland": {
+      "fa": "سومالی‌لند ایتالیا",
+      "item": "Q319984"
+    },
+    "Italy": {
+      "fa": "ایتالیا",
+      "item": "Q38"
+    },
+    "Ivory Coast": {
+      "fa": "ساحل عاج",
+      "item": "Q1008"
+    },
+    "Jakarta": {
+      "fa": "جاکارتا",
+      "item": "Q3630"
+    },
+    "Jamaica": {
+      "fa": "جامائیکا",
+      "item": "Q766"
+    },
+    "Japan": {
+      "fa": "ژاپن",
+      "item": "Q17"
+    },
+    "Jerusalem": {
+      "fa": "اورشلیم",
+      "item": "Q1218"
+    },
+    "Johor Bahru": {
+      "fa": "جوهور بهرو",
+      "item": "Q231318"
+    },
+    "Jordan": {
+      "fa": "اردن",
+      "item": "Q810"
+    },
+    "Juba": {
+      "fa": "جوبا",
+      "item": "Q1947"
+    },
+    "Judea": {
+      "fa": "یهودیه",
+      "item": "Q104028"
+    },
+    "Kabul": {
+      "fa": "کابل",
+      "item": "Q5838"
+    },
+    "Kalinago": {
+      "fa": "کاریب",
+      "item": "Q27106"
+    },
+    "Kalmar Union": {
+      "fa": "اتحاد کالمار",
+      "item": "Q62623"
+    },
+    "Kamerun": {
+      "fa": "کامرون آلمان",
+      "item": "Q668294"
+    },
+    "Kampala": {
+      "fa": "کامپالا",
+      "item": "Q3894"
+    },
+    "Karachi": {
+      "fa": "کراچی",
+      "item": "Q8660"
+    },
+    "Karakalpaks": {
+      "fa": "مردم قره‌قالپاق",
+      "item": "Q276315"
+    },
+    "Karasuk culture": {
+      "fa": "فرهنگ کاراسوک",
+      "item": "Q129282"
+    },
+    "Karelians": {
+      "fa": "کارلیایی‌ها",
+      "item": "Q213470"
+    },
+    "Karluks": {
+      "fa": "خلخ",
+      "item": "Q815677"
+    },
+    "Kaskaskia": {
+      "fa": "کاسکازیکا",
+      "item": "Q1085692"
+    },
+    "Kathmandu": {
+      "fa": "کاتماندو",
+      "item": "Q3037"
+    },
+    "Kaunas": {
+      "fa": "کاوناس",
+      "item": "Q4115712"
+    },
+    "Kazakhstan": {
+      "fa": "قزاقستان",
+      "item": "Q232"
+    },
+    "Kent": {
+      "fa": "کنت",
+      "item": "Q23298"
+    },
+    "Kenya": {
+      "fa": "کنیا",
+      "item": "Q114"
+    },
+    "Kerma": {
+      "fa": "کرمه",
+      "item": "Q1107569"
+    },
+    "Khanate of Sibir": {
+      "fa": "خانات سیبر",
+      "item": "Q190513"
+    },
+    "Khanty": {
+      "fa": "خانتی",
+      "item": "Q476030"
+    },
+    "Khartoum": {
+      "fa": "خارطوم",
+      "item": "Q1963"
+    },
+    "Khazars": {
+      "fa": "خزرها",
+      "item": "Q173282"
+    },
+    "Khiva": {
+      "fa": "خیوه",
+      "item": "Q486195"
+    },
+    "Khmer Empire": {
+      "fa": "امپراطوری خمر",
+      "item": "Q201705"
+    },
+    "Khoisan": {
+      "fa": "خویسان",
+      "item": "Q459387"
+    },
+    "Kieta": {
+      "fa": "کئیتا",
+      "item": "Q1187240"
+    },
+    "Kigali": {
+      "fa": "کیگالی",
+      "item": "Q3859"
+    },
+    "Kingdom of Brazil": {
+      "fa": "پادشاهی برزیل",
+      "item": "Q3932042"
+    },
+    "Kingdom of France": {
+      "fa": "پادشاهی فرانسه",
+      "item": "Q70972"
+    },
+    "Kingdom of Georgia": {
+      "fa": "پادشاهی متحد گرجستان",
+      "item": "Q154667"
+    },
+    "Kingdom of Hungary": {
+      "fa": "پادشاهی مجارستان",
+      "item": "Q171150"
+    },
+    "Kingdom of Ireland": {
+      "fa": "پادشاهی ایرلند",
+      "item": "Q215530"
+    },
+    "Kingdom of Sardinia": {
+      "fa": "پادشاهی ساردنی",
+      "item": "Q165154"
+    },
+    "Kingdom of the Two Sicilies": {
+      "fa": "پادشاهی دو سیسیلی",
+      "item": "Q180393"
+    },
+    "Kiowa": {
+      "fa": "مردم کیووا",
+      "item": "Q117100"
+    },
+    "Kokopo": {
+      "fa": "کوکوپو",
+      "item": "Q1017369"
+    },
+    "Korea": {
+      "fa": "کره",
+      "item": "Q18097"
+    },
+    "Koreans": {
+      "fa": "مردم کره‌ای",
+      "item": "Q484464"
+    },
+    "Koryaks": {
+      "fa": "مردمان کریاک",
+      "item": "Q281117"
+    },
+    "Kosovo": {
+      "fa": "کوزووو",
+      "item": "Q1246"
+    },
+    "Kuala Lumpur": {
+      "fa": "کوالالامپور",
+      "item": "Q1865"
+    },
+    "Kuching": {
+      "fa": "کوچینگ",
+      "item": "Q220445"
+    },
+    "Kuril Islands": {
+      "fa": "جزایر کوریل",
+      "item": "Q80389"
+    },
+    "Kushan Empire": {
+      "fa": "شاهنشاهی کوشانی",
+      "item": "Q25979"
+    },
+    "Kuwait": {
+      "fa": "کویت",
+      "item": "Q817"
+    },
+    "La Paz": {
+      "fa": "لاپاز",
+      "item": "Q1491"
+    },
+    "La Tène culture": {
+      "fa": "فرهنگ لا تن",
+      "item": "Q208247"
+    },
+    "Lagos": {
+      "fa": "لاگوس",
+      "item": "Q8673"
+    },
+    "Lahore": {
+      "fa": "لاهور",
+      "item": "Q11739"
+    },
+    "Laos": {
+      "fa": "لائوس",
+      "item": "Q819"
+    },
+    "Latvia": {
+      "fa": "لتونی",
+      "item": "Q211"
+    },
+    "Lebanon": {
+      "fa": "لبنان",
+      "item": "Q822"
+    },
+    "Lesotho": {
+      "fa": "لسوتو",
+      "item": "Q1013"
+    },
+    "Lhasa": {
+      "fa": "منطقه شینگوان",
+      "item": "Q1026100"
+    },
+    "Liberia": {
+      "fa": "لیبریا",
+      "item": "Q1014"
+    },
+    "Libreville": {
+      "fa": "لیبرویل",
+      "item": "Q3825"
+    },
+    "Libya": {
+      "fa": "لیبی",
+      "item": "Q1016"
+    },
+    "Lilongwe": {
+      "fa": "لیلونگوه",
+      "item": "Q3876"
+    },
+    "Lima": {
+      "fa": "لیما",
+      "item": "Q2868"
+    },
+    "Lisbon": {
+      "fa": "لیسبون",
+      "item": "Q597"
+    },
+    "Lithuania": {
+      "fa": "لیتوانی",
+      "item": "Q37"
+    },
+    "Ljubljana": {
+      "fa": "لیوبلیانا",
+      "item": "Q437"
+    },
+    "Lombardy": {
+      "fa": "لمباردی",
+      "item": "Q1210"
+    },
+    "London": {
+      "fa": "لندن",
+      "item": "Q84"
+    },
+    "Louisiana": {
+      "fa": "لوئیزیانا",
+      "item": "Q1588"
+    },
+    "Luanda": {
+      "fa": "لوآندا",
+      "item": "Q3897"
+    },
+    "Lucca": {
+      "fa": "لوکا",
+      "item": "Q13373"
+    },
+    "Lusaka": {
+      "fa": "لوساکا",
+      "item": "Q3881"
+    },
+    "Luxembourg": {
+      "fa": "لوکزامبورگ",
+      "item": "Q32"
+    },
+    "Lübeck": {
+      "fa": "لوبک",
+      "item": "Q2843"
+    },
+    "Madagascar": {
+      "fa": "ماداگاسکار",
+      "item": "Q1019"
+    },
+    "Madrid": {
+      "fa": "مادرید",
+      "item": "Q2807"
+    },
+    "Magadha": {
+      "fa": "ماگدها",
+      "item": "Q234009"
+    },
+    "Malabo": {
+      "fa": "مالابو",
+      "item": "Q3818"
+    },
+    "Malawi": {
+      "fa": "مالاوی",
+      "item": "Q1020"
+    },
+    "Malaysia": {
+      "fa": "مالزی",
+      "item": "Q833"
+    },
+    "Maldives": {
+      "fa": "مالدیو",
+      "item": "Q826"
+    },
+    "Mali": {
+      "fa": "مالی",
+      "item": "Q912"
+    },
+    "Malta": {
+      "fa": "مالت",
+      "item": "Q233"
+    },
+    "Managua": {
+      "fa": "ماناگوآ",
+      "item": "Q3274"
+    },
+    "Manama": {
+      "fa": "منامه",
+      "item": "Q3882"
+    },
+    "Manila": {
+      "fa": "مانیل",
+      "item": "Q1461"
+    },
+    "Mapuche": {
+      "fa": "ماپوچه",
+      "item": "Q178484"
+    },
+    "Maputo": {
+      "fa": "ماپوتو",
+      "item": "Q3889"
+    },
+    "Martinique": {
+      "fa": "مارتینیک",
+      "item": "Q17054"
+    },
+    "Maseru": {
+      "fa": "ماسرو",
+      "item": "Q3909"
+    },
+    "Mauretania": {
+      "fa": "مورتانیا",
+      "item": "Q309272"
+    },
+    "Mauritania": {
+      "fa": "موریتانی",
+      "item": "Q1025"
+    },
+    "Mauritius": {
+      "fa": "موریس",
+      "item": "Q1027"
+    },
+    "Mbabane": {
+      "fa": "مبابانه",
+      "item": "Q3904"
+    },
+    "Melbourne": {
+      "fa": "ملبورن",
+      "item": "Q3141"
+    },
+    "Mercia": {
+      "fa": "مرسیا",
+      "item": "Q105092"
+    },
+    "Mescalero": {
+      "fa": "بلک راک، نیومکزیکو",
+      "item": "Q56585"
+    },
+    "Mexico": {
+      "fa": "مکزیک",
+      "item": "Q96"
+    },
+    "Mexico City": {
+      "fa": "مکزیکو سیتی",
+      "item": "Q1489"
+    },
+    "Miami": {
+      "fa": "میامی",
+      "item": "Q8652"
+    },
+    "Milan": {
+      "fa": "میلان",
+      "item": "Q490"
+    },
+    "Minsk": {
+      "fa": "مینسک",
+      "item": "Q2280"
+    },
+    "Mississauga": {
+      "fa": "میسیساگا",
+      "item": "Q50816"
+    },
+    "Missouri": {
+      "fa": "میزوری",
+      "item": "Q1581"
+    },
+    "Modena": {
+      "fa": "مودنا",
+      "item": "Q279"
+    },
+    "Mogadishu": {
+      "fa": "موگادیشو",
+      "item": "Q2449"
+    },
+    "Moldova": {
+      "fa": "مولداوی",
+      "item": "Q217"
+    },
+    "Mombasa": {
+      "fa": "منباسه",
+      "item": "Q225641"
+    },
+    "Mongol Empire": {
+      "fa": "امپراتوری مغول",
+      "item": "Q12557"
+    },
+    "Mongolia": {
+      "fa": "مغولستان",
+      "item": "Q711"
+    },
+    "Mongols": {
+      "fa": "مغول",
+      "item": "Q41975"
+    },
+    "Monrovia": {
+      "fa": "مونروویا",
+      "item": "Q3748"
+    },
+    "Montana": {
+      "fa": "مونتانا",
+      "item": "Q1212"
+    },
+    "Monte Albán": {
+      "fa": "مونته آلبان",
+      "item": "Q464899"
+    },
+    "Montenegro": {
+      "fa": "مونته‌نگرو",
+      "item": "Q236"
+    },
+    "Montevideo": {
+      "fa": "مونته‌ویدئو",
+      "item": "Q1335"
+    },
+    "Montserrat": {
+      "fa": "مونتسرات",
+      "item": "Q13353"
+    },
+    "Moravians": {
+      "fa": "مردم موراوی",
+      "item": "Q756716"
+    },
+    "Morocco": {
+      "fa": "مراکش",
+      "item": "Q1028"
+    },
+    "Moscow": {
+      "fa": "مسکو",
+      "item": "Q649"
+    },
+    "Mostar": {
+      "fa": "موستار",
+      "item": "Q93347"
+    },
+    "Mozambique": {
+      "fa": "موزامبیک",
+      "item": "Q1029"
+    },
+    "Mughal Empire": {
+      "fa": "امپراتوری گورکانی",
+      "item": "Q33296"
+    },
+    "Muisca": {
+      "fa": "مویزکا",
+      "item": "Q828578"
+    },
+    "Mukalla": {
+      "fa": "مکلا",
+      "item": "Q310772"
+    },
+    "Multan": {
+      "fa": "مولتان",
+      "item": "Q185453"
+    },
+    "Muscat": {
+      "fa": "مسقط",
+      "item": "Q3826"
+    },
+    "Mysore": {
+      "fa": "میسور",
+      "item": "Q10086"
+    },
+    "N'Djamena": {
+      "fa": "انجامنا",
+      "item": "Q3659"
+    },
+    "Nahuas": {
+      "fa": "ناوز",
+      "item": "Q826591"
+    },
+    "Nairobi": {
+      "fa": "نایروبی",
+      "item": "Q3870"
+    },
+    "Namibia": {
+      "fa": "نامیبیا",
+      "item": "Q1030"
+    },
+    "Naples": {
+      "fa": "ناپل",
+      "item": "Q2634"
+    },
+    "Navajo": {
+      "fa": "ناواهو",
+      "item": "Q108266"
+    },
+    "Nayarit": {
+      "fa": "نایاریت",
+      "item": "Q79920"
+    },
+    "Naypyidaw": {
+      "fa": "نایپیداو",
+      "item": "Q37400"
+    },
+    "Nazca": {
+      "fa": "نازکا",
+      "item": "Q1711521"
+    },
+    "Nenets": {
+      "fa": "مردم ننتسی",
+      "item": "Q166176"
+    },
+    "Nepal": {
+      "fa": "نپال",
+      "item": "Q837"
+    },
+    "Netherlands": {
+      "fa": "هلند",
+      "item": "Q55"
+    },
+    "Netherlands Antilles": {
+      "fa": "آنتیل هلند",
+      "item": "Q25227"
+    },
+    "Neustria": {
+      "fa": "نوستریا",
+      "item": "Q106577"
+    },
+    "New Amsterdam": {
+      "fa": "نیو آمستردام",
+      "item": "Q223308"
+    },
+    "New South Wales": {
+      "fa": "نیو ساوت ولز",
+      "item": "Q3224"
+    },
+    "New Zealand": {
+      "fa": "نیوزیلند",
+      "item": "Q664"
+    },
+    "Niamey": {
+      "fa": "نیامی",
+      "item": "Q3674"
+    },
+    "Nicaragua": {
+      "fa": "نیکاراگوئه",
+      "item": "Q811"
+    },
+    "Nicosia": {
+      "fa": "نیکوزیا",
+      "item": "Q3856"
+    },
+    "Niger": {
+      "fa": "نیجر",
+      "item": "Q1032"
+    },
+    "Nigeria": {
+      "fa": "نیجریه",
+      "item": "Q1033"
+    },
+    "Niue": {
+      "fa": "نیووی",
+      "item": "Q34020"
+    },
+    "Nogai Horde": {
+      "fa": "اردوی نوقای",
+      "item": "Q631210"
+    },
+    "Norsemen": {
+      "fa": "نورس",
+      "item": "Q1211290"
+    },
+    "Northumbria": {
+      "fa": "پادشاهی نورثامبریا",
+      "item": "Q107299"
+    },
+    "Norway": {
+      "fa": "نروژ",
+      "item": "Q20"
+    },
+    "Nouakchott": {
+      "fa": "نواکشوط",
+      "item": "Q3688"
+    },
+    "Nouméa": {
+      "fa": "نومئا",
+      "item": "Q9733"
+    },
+    "Numidia": {
+      "fa": "نومیدیا",
+      "item": "Q102679"
+    },
+    "Oghuz Turks": {
+      "fa": "اغوز",
+      "item": "Q494462"
+    },
+    "Oglala": {
+      "fa": "اوگلالا",
+      "item": "Q543386"
+    },
+    "Okanagan": {
+      "fa": "اوکناگن",
+      "item": "Q1812222"
+    },
+    "Oman": {
+      "fa": "عمان",
+      "item": "Q842"
+    },
+    "Orange Free State": {
+      "fa": "ایالت آزاد اورنج",
+      "item": "Q218023"
+    },
+    "Oslo": {
+      "fa": "اسلو",
+      "item": "Q585"
+    },
+    "Ostrogoths": {
+      "fa": "اوستروگوت‌ها",
+      "item": "Q103122"
+    },
+    "Ottawa": {
+      "fa": "اتاوا",
+      "item": "Q1930"
+    },
+    "Ottoman Empire": {
+      "fa": "امپراتوری عثمانی",
+      "item": "Q12560"
+    },
+    "Ouagadougou": {
+      "fa": "اوآگادوگو",
+      "item": "Q3777"
+    },
+    "Paekche": {
+      "fa": "بکجه",
+      "item": "Q28428"
+    },
+    "Pahang": {
+      "fa": "پاهانگ",
+      "item": "Q191346"
+    },
+    "Pakistan": {
+      "fa": "پاکستان",
+      "item": "Q843"
+    },
+    "Panama": {
+      "fa": "پاناما",
+      "item": "Q804"
+    },
+    "Panama City": {
+      "fa": "پاناماسیتی",
+      "item": "Q3306"
+    },
+    "Papal States": {
+      "fa": "ایالات پاپی",
+      "item": "Q170174"
+    },
+    "Papua New Guinea": {
+      "fa": "پاپوآ گینه نو",
+      "item": "Q691"
+    },
+    "Paraguay": {
+      "fa": "پاراگوئه",
+      "item": "Q733"
+    },
+    "Paramaribo": {
+      "fa": "پاراماریبو",
+      "item": "Q3001"
+    },
+    "Parhae": {
+      "fa": "پادشاهی بالهه",
+      "item": "Q28322"
+    },
+    "Paris": {
+      "fa": "پاریس",
+      "item": "Q90"
+    },
+    "Parma": {
+      "fa": "پارما",
+      "item": "Q2683"
+    },
+    "Parthia": {
+      "fa": "پارت",
+      "item": "Q1645483"
+    },
+    "Parthian Empire": {
+      "fa": "شاهنشاهی اشکانی",
+      "item": "Q1986139"
+    },
+    "Pasto": {
+      "fa": "پاستو",
+      "item": "Q320015"
+    },
+    "Pechenegs": {
+      "fa": "پچنگ‌ها",
+      "item": "Q181752"
+    },
+    "Perak": {
+      "fa": "پراک",
+      "item": "Q188953"
+    },
+    "Pergamon": {
+      "fa": "پرگامون",
+      "item": "Q18986"
+    },
+    "Permians": {
+      "fa": "پرمیان",
+      "item": "Q2634718"
+    },
+    "Perth": {
+      "fa": "پرث",
+      "item": "Q3183"
+    },
+    "Peru": {
+      "fa": "پرو",
+      "item": "Q419"
+    },
+    "Philippines": {
+      "fa": "فیلیپین",
+      "item": "Q928"
+    },
+    "Phnom Penh": {
+      "fa": "پنوم‌پن",
+      "item": "Q1850"
+    },
+    "Phrygians": {
+      "fa": "فریجی‌ها",
+      "item": "Q149386"
+    },
+    "Picts": {
+      "fa": "پیکت",
+      "item": "Q102891"
+    },
+    "Podgorica": {
+      "fa": "پودگوریتسا",
+      "item": "Q23564"
+    },
+    "Poland": {
+      "fa": "لهستان",
+      "item": "Q36"
+    },
+    "Polish–Lithuanian Commonwealth": {
+      "fa": "مشترک‌المنافع لهستان–لیتوانی",
+      "item": "Q172107"
+    },
+    "Polynesians": {
+      "fa": "پولینزیایی‌ها",
+      "item": "Q1042001"
+    },
+    "Pomerania": {
+      "fa": "پومرانی",
+      "item": "Q104520"
+    },
+    "Pontremoli": {
+      "fa": "پونترمولی",
+      "item": "Q52240"
+    },
+    "Port Louis": {
+      "fa": "پورت‌لوئیس",
+      "item": "Q3929"
+    },
+    "Port Moresby": {
+      "fa": "پورت مورسبی",
+      "item": "Q36526"
+    },
+    "Port-au-Prince": {
+      "fa": "پورتو پرنس",
+      "item": "Q34261"
+    },
+    "Porto-Novo": {
+      "fa": "پورتو نووو",
+      "item": "Q3799"
+    },
+    "Portugal": {
+      "fa": "پرتغال",
+      "item": "Q45"
+    },
+    "Portuguese Guinea": {
+      "fa": "گینه پرتغالی",
+      "item": "Q2002279"
+    },
+    "Potawatomi": {
+      "fa": "پاتواتومی",
+      "item": "Q1065583"
+    },
+    "Prague": {
+      "fa": "پراگ",
+      "item": "Q1085"
+    },
+    "Praia": {
+      "fa": "پرایا",
+      "item": "Q3751"
+    },
+    "Pretoria": {
+      "fa": "پرتوریا",
+      "item": "Q3926"
+    },
+    "Pristina": {
+      "fa": "پریشتینا",
+      "item": "Q25270"
+    },
+    "Prussia": {
+      "fa": "پروس",
+      "item": "Q38872"
+    },
+    "Pskov": {
+      "fa": "پسکوف",
+      "item": "Q2214"
+    },
+    "Puerto Rico": {
+      "fa": "پورتوریکو",
+      "item": "Q1183"
+    },
+    "Punjab": {
+      "fa": "پنجاب",
+      "item": "Q169132"
+    },
+    "Pyongyang": {
+      "fa": "پیونگ‌یانگ",
+      "item": "Q18808"
+    },
+    "Qataban": {
+      "fa": "دولت قتبان",
+      "item": "Q748595"
+    },
+    "Qatar": {
+      "fa": "قطر",
+      "item": "Q846"
+    },
+    "Qom": {
+      "fa": "قم",
+      "item": "Q170573"
+    },
+    "Quapaw": {
+      "fa": "کواپا",
+      "item": "Q1268882"
+    },
+    "Queensland": {
+      "fa": "کوئینزلند",
+      "item": "Q36074"
+    },
+    "Quezon City": {
+      "fa": "کزون سیتی",
+      "item": "Q1475"
+    },
+    "Quito": {
+      "fa": "کیتو",
+      "item": "Q2900"
+    },
+    "Rabat": {
+      "fa": "رباط",
+      "item": "Q3551"
+    },
+    "Rama": {
+      "fa": "راما",
+      "item": "Q160213"
+    },
+    "Rawalpindi": {
+      "fa": "راولپندی",
+      "item": "Q93230"
+    },
+    "Riga": {
+      "fa": "ریگا",
+      "item": "Q1773"
+    },
+    "Rio de Janeiro": {
+      "fa": "ریو د ژانیرو",
+      "item": "Q8678"
+    },
+    "Riyadh": {
+      "fa": "ریاض",
+      "item": "Q3692"
+    },
+    "Roman Empire": {
+      "fa": "امپراتوری روم",
+      "item": "Q2277"
+    },
+    "Roman Republic": {
+      "fa": "جمهوری روم",
+      "item": "Q17167"
+    },
+    "Romania": {
+      "fa": "رومانی",
+      "item": "Q218"
+    },
+    "Rome": {
+      "fa": "رم",
+      "item": "Q220"
+    },
+    "Rupert's Land": {
+      "fa": "روپرتز لند",
+      "item": "Q738395"
+    },
+    "Rus' Khaganate": {
+      "fa": "خاقانات روس",
+      "item": "Q1618896"
+    },
+    "Russian Empire": {
+      "fa": "امپراتوری روسیه",
+      "item": "Q34266"
+    },
+    "Rwanda": {
+      "fa": "رواندا",
+      "item": "Q1037"
+    },
+    "Ryazan": {
+      "fa": "ریازان",
+      "item": "Q2746"
+    },
+    "Sabines": {
+      "fa": "سابین",
+      "item": "Q108356"
+    },
+    "Saint Kitts and Nevis": {
+      "fa": "سنت کیتس و نویس",
+      "item": "Q763"
+    },
+    "Saint Lucia": {
+      "fa": "سنت لوسیا",
+      "item": "Q760"
+    },
+    "Saint Vincent and the Grenadines": {
+      "fa": "سنت وینسنت و گرنادین‌ها",
+      "item": "Q757"
+    },
+    "Samanid Empire": {
+      "fa": "دولت سامانی",
+      "item": "Q12150341"
+    },
+    "Samnites": {
+      "fa": "سامنیت",
+      "item": "Q500272"
+    },
+    "Samoa": {
+      "fa": "ساموآ",
+      "item": "Q683"
+    },
+    "San Marino": {
+      "fa": "سان مارینو",
+      "item": "Q238"
+    },
+    "San Salvador": {
+      "fa": "سان سالوادور",
+      "item": "Q3110"
+    },
+    "Santiago": {
+      "fa": "سانتیاگو",
+      "item": "Q2887"
+    },
+    "Santo Domingo": {
+      "fa": "سانتو دومینگو",
+      "item": "Q34820"
+    },
+    "Sarajevo": {
+      "fa": "سارایوو",
+      "item": "Q11194"
+    },
+    "Sarawak": {
+      "fa": "ساراواک",
+      "item": "Q170462"
+    },
+    "Sardinia": {
+      "fa": "ساردنی",
+      "item": "Q1462"
+    },
+    "Sasanian Empire": {
+      "fa": "شاهنشاهی ساسانی",
+      "item": "Q83891"
+    },
+    "Saudi Arabia": {
+      "fa": "عربستان سعودی",
+      "item": "Q851"
+    },
+    "Savoy": {
+      "fa": "ساوی",
+      "item": "Q14118"
+    },
+    "Saxons": {
+      "fa": "زاکسن‌ها",
+      "item": "Q101985"
+    },
+    "Saxony": {
+      "fa": "زاکسن",
+      "item": "Q1202"
+    },
+    "Schaumburg-Lippe": {
+      "fa": "کنت‌نشین شاومبورگ",
+      "item": "Q310650"
+    },
+    "Scotland": {
+      "fa": "اسکاتلند",
+      "item": "Q22"
+    },
+    "Scythians": {
+      "fa": "سکاها",
+      "item": "Q131802"
+    },
+    "Seljuk Empire": {
+      "fa": "امپراتوری سلجوقی",
+      "item": "Q3708094"
+    },
+    "Senegal": {
+      "fa": "سنگال",
+      "item": "Q1041"
+    },
+    "Seoul": {
+      "fa": "سئول",
+      "item": "Q8684"
+    },
+    "Serbia": {
+      "fa": "صربستان",
+      "item": "Q403"
+    },
+    "Severians": {
+      "fa": "سوریان‌ها",
+      "item": "Q640444"
+    },
+    "Shawnee": {
+      "fa": "شاونی",
+      "item": "Q253436"
+    },
+    "Shirvan": {
+      "fa": "شیروان",
+      "item": "Q638064"
+    },
+    "Shuar": {
+      "fa": "شوار",
+      "item": "Q1296766"
+    },
+    "Sicily": {
+      "fa": "سیسیل",
+      "item": "Q1460"
+    },
+    "Sierra Leone": {
+      "fa": "سیرالئون",
+      "item": "Q1044"
+    },
+    "Silla": {
+      "fa": "شیلا",
+      "item": "Q28456"
+    },
+    "Singapore": {
+      "fa": "سنگاپور",
+      "item": "Q334"
+    },
+    "Skopje": {
+      "fa": "اسکوپیه",
+      "item": "Q384"
+    },
+    "Slovakia": {
+      "fa": "اسلواکی",
+      "item": "Q214"
+    },
+    "Slovenia": {
+      "fa": "اسلوونی",
+      "item": "Q215"
+    },
+    "Sofia": {
+      "fa": "صوفیه",
+      "item": "Q472"
+    },
+    "Sokoto Caliphate": {
+      "fa": "خلافت سوکوتو",
+      "item": "Q600524"
+    },
+    "Solomon Islands": {
+      "fa": "جزایر سلیمان",
+      "item": "Q685"
+    },
+    "Somalia": {
+      "fa": "سومالی",
+      "item": "Q1045"
+    },
+    "South Africa": {
+      "fa": "آفریقای جنوبی",
+      "item": "Q258"
+    },
+    "South Australia": {
+      "fa": "استرالیای جنوبی",
+      "item": "Q35715"
+    },
+    "South Carolina": {
+      "fa": "کارولینای جنوبی",
+      "item": "Q1456"
+    },
+    "South Sudan": {
+      "fa": "سودان جنوبی",
+      "item": "Q958"
+    },
+    "Spain": {
+      "fa": "اسپانیا",
+      "item": "Q29"
+    },
+    "Spanish Guinea": {
+      "fa": "گینه اسپانیایی",
+      "item": "Q1232509"
+    },
+    "Spanish Sahara": {
+      "fa": "صحرای اسپانیا",
+      "item": "Q689837"
+    },
+    "Spanish West Africa": {
+      "fa": "زبان اسپانیایی در آفریقا",
+      "item": "Q1191986"
+    },
+    "Srinagar": {
+      "fa": "سرینگر",
+      "item": "Q170115"
+    },
+    "Stockholm": {
+      "fa": "استکهلم",
+      "item": "Q1754"
+    },
+    "Straits Settlements": {
+      "fa": "شهرک‌های تنگه",
+      "item": "Q376178"
+    },
+    "Sudan": {
+      "fa": "سودان",
+      "item": "Q1049"
+    },
+    "Suebi": {
+      "fa": "سوئبی‌ها",
+      "item": "Q155085"
+    },
+    "Sultanate of Zanzibar": {
+      "fa": "سلطان‌نشین زنگبار",
+      "item": "Q157904"
+    },
+    "Susquehannock": {
+      "fa": "سوسکوهانوک",
+      "item": "Q1279673"
+    },
+    "Suva": {
+      "fa": "سووا",
+      "item": "Q38807"
+    },
+    "Swabia": {
+      "fa": "سوابیا",
+      "item": "Q11812551"
+    },
+    "Sweden": {
+      "fa": "سوئد",
+      "item": "Q34"
+    },
+    "Swedes": {
+      "fa": "سوئدی‌ها",
+      "item": "Q165192"
+    },
+    "Switzerland": {
+      "fa": "سوئیس",
+      "item": "Q39"
+    },
+    "Sydney": {
+      "fa": "سیدنی",
+      "item": "Q3130"
+    },
+    "Syria": {
+      "fa": "سوریه",
+      "item": "Q858"
+    },
+    "Taipei": {
+      "fa": "تایپه",
+      "item": "Q1867"
+    },
+    "Taiwan": {
+      "fa": "تایوان",
+      "item": "Q865"
+    },
+    "Tajikistan": {
+      "fa": "تاجیکستان",
+      "item": "Q863"
+    },
+    "Tallinn": {
+      "fa": "تالین",
+      "item": "Q1770"
+    },
+    "Tarfaya": {
+      "fa": "طرفایه",
+      "item": "Q988654"
+    },
+    "Tashir": {
+      "fa": "تاشیر",
+      "item": "Q598741"
+    },
+    "Tashkent": {
+      "fa": "تاشکند",
+      "item": "Q269"
+    },
+    "Tasmania": {
+      "fa": "تاسمانی",
+      "item": "Q34366"
+    },
+    "Tegucigalpa": {
+      "fa": "تگوسیگالپا",
+      "item": "Q3238"
+    },
+    "Tehran": {
+      "fa": "تهران",
+      "item": "Q3616"
+    },
+    "Teotihuacan": {
+      "fa": "تئوتیئواکان",
+      "item": "Q172613"
+    },
+    "Thailand": {
+      "fa": "تایلند",
+      "item": "Q869"
+    },
+    "Thimphu": {
+      "fa": "تیمفو",
+      "item": "Q9270"
+    },
+    "Thrace": {
+      "fa": "تراکیه",
+      "item": "Q41741"
+    },
+    "Thuringia": {
+      "fa": "تورینگن",
+      "item": "Q1205"
+    },
+    "Tibet": {
+      "fa": "تبت",
+      "item": "Q17252"
+    },
+    "Tibetan Empire": {
+      "fa": "امپراتوری تبت",
+      "item": "Q2431480"
+    },
+    "Tibetans": {
+      "fa": "مردم تبتی",
+      "item": "Q187985"
+    },
+    "Timurid Empire": {
+      "fa": "امپراتوری تیموری",
+      "item": "Q484195"
+    },
+    "Togo": {
+      "fa": "توگو",
+      "item": "Q945"
+    },
+    "Tokyo": {
+      "fa": "توکیو",
+      "item": "Q1490"
+    },
+    "Tonga": {
+      "fa": "تونگا",
+      "item": "Q678"
+    },
+    "Totonac": {
+      "fa": "توتوناک",
+      "item": "Q898658"
+    },
+    "Travancore": {
+      "fa": "تراوانکور",
+      "item": "Q150058"
+    },
+    "Trinidad": {
+      "fa": "ترینیداد",
+      "item": "Q128323"
+    },
+    "Trinidad and Tobago": {
+      "fa": "ترینیداد و توباگو",
+      "item": "Q754"
+    },
+    "Tripolitania": {
+      "fa": "تریپولیتانیا",
+      "item": "Q192435"
+    },
+    "Tunis": {
+      "fa": "تونس",
+      "item": "Q3572"
+    },
+    "Tunisia": {
+      "fa": "تونس",
+      "item": "Q948"
+    },
+    "Turan": {
+      "fa": "توران",
+      "item": "Q164585"
+    },
+    "Turkmenistan": {
+      "fa": "ترکمنستان",
+      "item": "Q874"
+    },
+    "Turks and Caicos Islands": {
+      "fa": "جزایر تورکس و کایکوس",
+      "item": "Q18221"
+    },
+    "Tuscany": {
+      "fa": "توسکانی",
+      "item": "Q1273"
+    },
+    "Tuʻi Tonga Empire": {
+      "fa": "امپراتوری توئی تونگا",
+      "item": "Q842390"
+    },
+    "Ucluelet": {
+      "fa": "یوکلولت",
+      "item": "Q994047"
+    },
+    "Uganda": {
+      "fa": "اوگاندا",
+      "item": "Q1036"
+    },
+    "Ukraine": {
+      "fa": "اوکراین",
+      "item": "Q212"
+    },
+    "Umayyad Caliphate": {
+      "fa": "خلافت اموی",
+      "item": "Q8575586"
+    },
+    "Unfederated Malay States": {
+      "fa": "کشورهای مالایای فدرال نشده",
+      "item": "Q1973084"
+    },
+    "United Arab Emirates": {
+      "fa": "امارات متحده عربی",
+      "item": "Q878"
+    },
+    "United Kingdom": {
+      "fa": "بریتانیا",
+      "item": "Q145"
+    },
+    "United Kingdom of Great Britain and Ireland": {
+      "fa": "پادشاهی متحد بریتانیای کبیر و ایرلند",
+      "item": "Q174193"
+    },
+    "United Provinces of the Río de la Plata": {
+      "fa": "استان‌های متحد ریو د لا پلاتا",
+      "item": "Q738144"
+    },
+    "United States": {
+      "fa": "ایالات متحده آمریکا",
+      "item": "Q30"
+    },
+    "United States Virgin Islands": {
+      "fa": "جزایر ویرجین ایالات متحده",
+      "item": "Q11703"
+    },
+    "Ur": {
+      "fa": "اور",
+      "item": "Q5699"
+    },
+    "Urartu": {
+      "fa": "اورارتو",
+      "item": "Q185068"
+    },
+    "Uruguay": {
+      "fa": "اروگوئه",
+      "item": "Q77"
+    },
+    "Uyghurs": {
+      "fa": "اویغورها",
+      "item": "Q46118"
+    },
+    "Uzbekistan": {
+      "fa": "ازبکستان",
+      "item": "Q265"
+    },
+    "Valdivia": {
+      "fa": "بالدیبیا",
+      "item": "Q160687"
+    },
+    "Valletta": {
+      "fa": "والتا",
+      "item": "Q23800"
+    },
+    "Vandals": {
+      "fa": "وندال‌ها",
+      "item": "Q42211"
+    },
+    "Vatsa": {
+      "fa": "واتسا",
+      "item": "Q1331184"
+    },
+    "Venezuela": {
+      "fa": "ونزوئلا",
+      "item": "Q717"
+    },
+    "Venice": {
+      "fa": "ونیز",
+      "item": "Q641"
+    },
+    "Viceroyalty of New Granada": {
+      "fa": "نایب‌الملک‌نشین گرانادای جدید",
+      "item": "Q8965"
+    },
+    "Viceroyalty of Peru": {
+      "fa": "نایب‌الملک‌نشین پرو",
+      "item": "Q211435"
+    },
+    "Viceroyalty of the Río de la Plata": {
+      "fa": "نایب‌الملک نشین ریو د لا پلاتا",
+      "item": "Q210551"
+    },
+    "Vienna": {
+      "fa": "وین",
+      "item": "Q1741"
+    },
+    "Vientiane": {
+      "fa": "وینتیان",
+      "item": "Q9326"
+    },
+    "Vilnius": {
+      "fa": "ویلنیوس",
+      "item": "Q216"
+    },
+    "Virginia": {
+      "fa": "ویرجینیا",
+      "item": "Q1370"
+    },
+    "Visigothic Kingdom": {
+      "fa": "پادشاهی ویزیگوت",
+      "item": "Q126936"
+    },
+    "Visigoths": {
+      "fa": "ویزیگوت‌ها",
+      "item": "Q23693"
+    },
+    "Warsaw": {
+      "fa": "ورشو",
+      "item": "Q270"
+    },
+    "Wellington": {
+      "fa": "ولینگتون",
+      "item": "Q23661"
+    },
+    "Wessex": {
+      "fa": "وسکس",
+      "item": "Q105313"
+    },
+    "West Bank": {
+      "fa": "کرانه باختری رود اردن",
+      "item": "Q36678"
+    },
+    "West Francia": {
+      "fa": "فرانک باختری",
+      "item": "Q46370"
+    },
+    "Western Australia": {
+      "fa": "استرالیای غربی",
+      "item": "Q3206"
+    },
+    "Western Roman Empire": {
+      "fa": "امپراتوری روم غربی",
+      "item": "Q42834"
+    },
+    "Wetzlar": {
+      "fa": "وتسلار",
+      "item": "Q4178"
+    },
+    "Windhoek": {
+      "fa": "ویندهوک",
+      "item": "Q3935"
+    },
+    "Württemberg": {
+      "fa": "وورتمبرگ",
+      "item": "Q159626"
+    },
+    "Xiongnu": {
+      "fa": "شیونگ نو",
+      "item": "Q188836"
+    },
+    "Yamnaya culture": {
+      "fa": "فرهنگ گورچالی",
+      "item": "Q426737"
+    },
+    "Yamoussoukro": {
+      "fa": "یاموسوکرو",
+      "item": "Q3768"
+    },
+    "Yemen": {
+      "fa": "یمن",
+      "item": "Q805"
+    },
+    "Yerevan": {
+      "fa": "ایروان",
+      "item": "Q1953"
+    },
+    "Yuezhi": {
+      "fa": "یوئه ژی",
+      "item": "Q467985"
+    },
+    "Yugoslavia": {
+      "fa": "یوگسلاوی",
+      "item": "Q36704"
+    },
+    "Zagreb": {
+      "fa": "زاگرب",
+      "item": "Q1435"
+    },
+    "Zambia": {
+      "fa": "زامبیا",
+      "item": "Q953"
+    },
+    "Zanzibar": {
+      "fa": "زنگبار",
+      "item": "Q1774"
+    },
+    "Zinder": {
+      "fa": "زیندر",
+      "item": "Q204365"
+    }
+  }
+}

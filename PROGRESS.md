@@ -12,3 +12,7 @@
 1. Run regression cases for exact-day modern independence, overlapping cultural observations and map controls at small viewport sizes.
 2. Measure the production build and verify deployment at the GitHub project subpath.
 3. Next release: expand reviewed entity identities and dossiers beyond the current core. Preserve the raw-source record wherever chronology or classification is disputed.
+
+## Persian edition
+
+The user's language update is implemented in the interface, layout, Gregorian date formatter, search normalizer, keyboard form inputs and map labels. All 27 journey stops, 19 place records, 19 events, 11 dossiers, 50 editorial source titles and six image captions have Persian editions that preserve source identifiers and dates. The English README has a companion Persian edition. The remaining release checks cover the full name dictionary, fresh Persian screenshots, GitHub Actions and the live Pages subpath.

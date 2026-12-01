@@ -1,11 +1,12 @@
 """Reproject Natural Earth's public-domain 3.2.0 shaded relief for Leaflet."""
 import hashlib
 import io
+import json
 import math
 import sys
 import zipfile
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[2]
 archive = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data/raw/SR_50M.zip"
@@ -24,4 +25,21 @@ for y in range(0, height, 8):
     a, b = row(y), row(y + 8)
     mesh.append(((0, y, width, y+8), (0, a, 0, b, width, b, width, a)))
 projected = image.transform((width, height), Image.Transform.MESH, mesh, Image.Resampling.BICUBIC)
+# Mask the publisher's flat-gray water using the bundled physical coastline.
+# The vector and relief share modern coverage and a 1:50m source scale.
+mask = Image.new("L", projected.size)
+draw = ImageDraw.Draw(mask)
+def pixel(point):
+    lon, lat = point[:2]
+    northing = math.asinh(math.tan(math.radians(max(-89.9, min(89.9, lat)))))
+    return ((lon + 180) * width / 360, (1 - northing / limit) * height / 2)
+land = json.loads((ROOT / "public/atlas/land.geojson").read_text())
+for feature in land["features"]:
+    geometry = feature["geometry"]
+    polygons = [geometry["coordinates"]] if geometry["type"] == "Polygon" else geometry["coordinates"]
+    for outer, *holes in polygons:
+        draw.polygon([pixel(p) for p in outer], fill=255)
+        for hole in holes:
+            draw.polygon([pixel(p) for p in hole], fill=0)
+projected.putalpha(mask)
 projected.save(ROOT / "public/images/terrain.webp", quality=83, method=6)
