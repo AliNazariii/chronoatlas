@@ -797,6 +797,9 @@ function setPop(kind) {
           )}<button class="text-btn" data-action="inspect">${icon('Crosshair', 15)} تاریخچهٔ یک نقطه</button><button class="text-btn map-world" data-action="world">${icon('Globe2', 15)} نمایش کل جهان</button>`
       : '<h3>راهنمای علائم</h3><p><i class="swatch"></i> قلمرو یا ناحیهٔ ثبت‌شده</p><p><i class="swatch dashed"></i> مرز تقریبی</p><p><i class="swatch dotted"></i> حوزهٔ فرهنگی</p><p><i class="swatch blank"></i> فاقد مرز مستند</p><p><i class="dot-key"></i> مکان تاریخی</p><p><i class="event-key"></i> رویداد تاریخی</p><small>نمایش مرز تقریبی را در بخش لایه‌ها فعال کنید. هر رنگ نشان‌دهندهٔ یک رکورد است و محدوده‌ها ممکن است هم‌پوشانی داشته باشند.</small>'
 }
+function historyExport(row) {
+  return {...row, observations:row.observations.map(o=>({...o,nameFa:mapName(o.name),controlFa:category(o.control),subjectFa:mapName(o.subject)}))}
+}
 function download() {
   const f = pickFeature(),
     d = f ? entityDossier(f.properties) : null
@@ -806,8 +809,9 @@ function download() {
           type: 'Location history',
           coordinates: state.focus,
           place: state.place?.name,
-          benchmarks: state.history,
-          intervals: state.intervals,
+          locale: 'fa',
+          benchmarks: state.history.map(historyExport),
+          intervals: state.intervals.map(historyExport),
           citations: [
             ...index.sources,
             ...(state.place?.sourceIds || []).map(sourceOf),

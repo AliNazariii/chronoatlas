@@ -63,7 +63,14 @@ The raw source inputs are checked in. Acquisition verifies SHA-256 digests and d
 
 Leaflet draws independent panes for each comparison date. The browser selects observations using civil years or inclusive ISO dates, switches geometry resolution by zoom, and loads historical slices on demand. A worker uses a bounding-box index and exact polygon tests, including holes, to trace arbitrary points. Precomputed lookups accelerate the 19 curated places. Polygon differences are measured using a spherical equal-area transform. Source-polygon areas in the data use EPSG:6933.
 
-The [GitHub Actions workflow](.github/workflows/pages.yml) verifies the geographic distribution, runs the model and browser tests, builds the static site and deploys `dist/` on changes to `main`. On a fork, choose **Settings → Pages → Source → GitHub Actions**. The relative build base supports project Pages paths.
+The live site uses GitHub Pages’ **Deploy from a branch** setting, with branch `gh-pages` and folder `/ (root)`. The source stays on `main`. After committing a tested change, run the following command using an account with push access:
+
+```sh
+npm run publish:pages
+```
+
+The publisher builds the site and pushes a fast-forward commit on `gh-pages`. The branch contains only the static distribution, the bundled notices, a `.nojekyll` marker and a `version.json` giving the source commit. The publishing script never force-pushes. The relative build base supports project Pages paths. [Optional workflow template for maintainers with Actions workflow permissions](docs/examples/pages.yml)
+
 
 ## Rights and historical scope
 

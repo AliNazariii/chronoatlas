@@ -44,10 +44,10 @@ LETTERS = {"a":"ا","b":"ب","c":"ک","d":"د","e":"ِ","f":"ف","g":"گ","h":"�
            "s":"س","t":"ت","u":"و","v":"و","w":"و","x":"کس","y":"ی","z":"ز"}
 INITIAL = {"a":"اَ","e":"اِ","i":"ای","o":"اُ","u":"او"}
 DIGRAPHS = {"sch":"ش","tsh":"چ","tch":"چ","sh":"ش","ch":"چ","zh":"ژ","kh":"خ","gh":"غ","dh":"د",
-            "th":"ت","ph":"ف","ng":"نگ","ts":"تس","zh":"ژ","qu":"کو","ck":"ک","dg":"ج",
+            "th":"ت","ph":"ف","ng":"نگ","ts":"تس","qu":"کو","ck":"ک","dg":"ج",
             "ee":"ی","oo":"و","ou":"او","au":"او","ai":"ای","ay":"ای","ei":"ی","ie":"ی","aa":"ا"}
 SPECIAL = str.maketrans({"ł":"l","đ":"d","ð":"d","þ":"th","æ":"ae","œ":"oe","ø":"o","ŋ":"ng",
-                         "ɨ":"i","ı":"i","ʷ":"w","ʰ":"h","ß":"ss","β":"v","θ":"th","ω":"o"})
+                         "ɨ":"i","ʉ":"u","ɬ":"l","ı":"i","ʷ":"w","ʰ":"h","ß":"ss","β":"v","θ":"th","ω":"o"})
 DIRECTIONS = {"northern":"شمالی","north":"شمالی","upper":"علیا","southern":"جنوبی","south":"جنوبی",
               "eastern":"شرقی","east":"شرقی","western":"غربی","west":"غربی","central":"مرکزی",
               "lower":"سفلی","northwestern":"شمال غربی","northeastern":"شمال شرقی",
@@ -148,7 +148,7 @@ def generate():
         key = name.strip().casefold()
         method = "editorial" if key in MANUAL else "wikidata" if key in WIKIDATA else "transcription"
         fa = " ".join(render(name).split()).strip("– ")
-        if not fa or re.search(r"[A-Za-z0-9]", fa) or not re.search(r"[\u0600-\u06ff]", fa):
+        if not fa or any(ch.isalpha() and "ARABIC" not in unicodedata.name(ch, "") for ch in fa) or re.search(r"[0-9]", fa) or not re.search(r"[\u0600-\u06ff]", fa):
             raise ValueError(f"No usable Persian label for {name!r}: {fa!r}")
         data[name] = fa
         methods[method] += 1

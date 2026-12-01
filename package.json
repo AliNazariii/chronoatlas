@@ -9,7 +9,8 @@
     "build": "vite build --base=./ && node scripts/package-notices.js",
     "test": "node --test tests/*.test.js",
     "test:e2e": "playwright test",
-    "data:places": "node scripts/build-place-histories.js"
+    "data:places": "node scripts/build-place-histories.js",
+    "publish:pages": "npm test && npm run build && node scripts/publish-pages.js"
   },
   "dependencies": {
     "@fontsource/noto-naskh-arabic": "^5.3.0",

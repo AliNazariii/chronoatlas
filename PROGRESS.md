@@ -9,10 +9,14 @@
 
 ## Prioritized backlog
 
-1. Run regression cases for exact-day modern independence, overlapping cultural observations and map controls at small viewport sizes.
-2. Measure the production build and verify deployment at the GitHub project subpath.
+1. Completed regression checks for exact-day independence, overlapping cultural observations and narrow-screen map controls.
+2. Measured the production build under the project subpath. The verification record contains the timing method and results.
 3. Next release: expand reviewed entity identities and dossiers beyond the current core. Preserve the raw-source record wherever chronology or classification is disputed.
 
 ## Persian edition
 
-The user's language update is implemented in the interface, layout, Gregorian date formatter, search normalizer, keyboard form inputs and map labels. All 27 journey stops, 19 place records, 19 events, 11 dossiers, 50 editorial source titles and six image captions have Persian editions that preserve source identifiers and dates. The English README has a companion Persian edition. The remaining release checks cover the full name dictionary, fresh Persian screenshots, GitHub Actions and the live Pages subpath.
+The user's language update is implemented in the interface, layout, Gregorian date formatter, search normalizer, keyboard form inputs and map labels. All 27 journey stops, 19 place records, 19 events, 11 dossiers, 50 editorial source titles and six image captions have Persian editions that preserve source identifiers and dates. The English README has a companion Persian edition. The release includes 3,293 Persian map and attribute labels. The dictionary coverage check passed, along with the RTL browser tests and Persian production preview. The release script uses native GitHub Pages branch hosting.
+
+## Release verification
+
+Local checks passed for all 14 model and content tests, seven Python geographic integration tests, the Persian dictionary reproducibility check, and eleven browser scenarios. Static output and screenshots were generated for the Persian interface. Publication is configured for the root of the gh-pages branch.

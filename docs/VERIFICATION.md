@@ -32,3 +32,7 @@ Five fresh Chromium contexts used the static production build on loopback. Measu
 | Encoded resource bodies observed at readiness | 3,162,680 bytes |
 
 Run `node scripts/benchmark.js http://127.0.0.1:49128/chronoatlas/` against the production preview to repeat the measurements. The committed [screen gallery](screenshots/) includes the atlas, comparison divider, journey chooser and mobile map. Local timing is separate from network latency on the public deployment.
+
+## Publication method
+
+The connected GitHub OAuth credential can publish repository branches. It lacks the separate permission to introduce Actions workflows. This edition uses native GitHub Pages branch publication and a fast-forward-only release script. The CI template is available in `docs/examples/pages.yml` for maintainers who choose workflow-based publication later.
