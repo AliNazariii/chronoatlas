@@ -2,6 +2,8 @@
 
 Release checks were run on 2 December 2026. The atlas was exercised in Chromium at 1440 × 900 and 390 × 844. The production files were served under the GitHub project path `/chronoatlas/` for the local browser tests.
 
+The release passed 14 model and content tests, seven Python geographic integration tests, the Persian name coverage/rebuild check and all eleven Playwright scenarios on the production preview.
+
 ## Verified cases
 
 - Model, spatial and content checks cover BCE arithmetic, solar/Gregorian day validation using Persian input, point hits on holes and shared edges, the antimeridian, equal-area differences, identity and source references, and equivalence of the Persian and original content records.
