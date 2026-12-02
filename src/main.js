@@ -691,7 +691,7 @@ function sourcesDialog() {
     <p class="note">تعداد شناسه‌ها به رکوردهای منابع اشاره دارد. میزان پوشش در هر منطقه و دوره فرق می‌کند.</p><h3>داده‌های نقشه</h3>
     ${index.sources.map((s) => `<div class="source-row"><strong>${esc(s.title)}</strong><small>${esc(s.license==='Public domain'?'مالکیت عمومی':s.license)}</small><a target="_blank" rel="noopener" href="${esc(s.url)}">ناشر ${icon('ExternalLink', 12)}</a></div>`).join('')}
     <div class="source-row"><strong>نچرال ارث · پستی‌وبلندی زمین، نسخهٔ ۳٫۲٫۰</strong><small>مالکیت عمومی</small><a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/" target="_blank" rel="noopener">ناشر ${icon('ExternalLink', 12)}</a></div>
-    <button class="outline" data-action="analytics">مشاهدهٔ آمار اطلس</button><h3>یادداشت‌های پژوهش</h3>${[
+    <a href="./name-review.html" target="_blank" rel="noopener">نام‌نامهٔ فارسی و منابع هر نام</a><p><button class="outline" data-action="analytics">مشاهدهٔ آمار اطلس</button></p><h3>یادداشت‌های پژوهش</h3>${[
       ['راهنمای فارسی و روش خواندن نقشه‌ها', 'docs/GUIDE.fa.md'],
       ['فهرست منابع و مجوزها', 'docs/DATA_SOURCES.md'],
       ['پوشش داده‌ها', 'DATA_COVERAGE.md'],

@@ -2,7 +2,7 @@
 
 **[راهنمای فارسی](README.fa.md)** · **[Open the historical atlas](https://alinazariii.github.io/chronoatlas/)** · [Coverage](DATA_COVERAGE.md) · [Sources and licenses](docs/DATA_SOURCES.md) · [Methodology](docs/METHODOLOGY.md)
 
-The application is in Persian, with a right-to-left interface, Persian-script map labels, Persian digits and Gregorian/BCE date entry. Explore a place across time, compare two dated maps and inspect the evidence behind each outline. ChronoAtlas opens over the Roman Mediterranean in 100 CE. All geometry, terrain, images and fonts are served from the repository’s GitHub Pages site.
+The application is in Persian, with a right-to-left interface, Persian-script map labels, Persian digits and Gregorian/BCE date entry. Explore a place across time, compare two dated maps and inspect the evidence behind each outline. ChronoAtlas opens over the Roman Mediterranean in 100 CE. All geometry, terrain, images and fonts are served from the repository’s GitHub Pages site. The searchable [Persian name register](https://alinazariii.github.io/chronoatlas/name-review.html) records the source or unresolved status of each of the 1,823 formerly transcribed names.
 
 ![ChronoAtlas showing the Roman Empire in 100 CE, the territorial field guide and the timeline](docs/screenshots/atlas-desktop.png)
 

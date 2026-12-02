@@ -22,3 +22,9 @@ The user's language update is implemented in the interface, layout, Gregorian da
 Local checks passed for all 14 model and content tests, seven Python geographic integration tests, the Persian dictionary reproducibility check, and eleven browser scenarios. Static output and screenshots were generated for the Persian interface. Publication is configured for the root of the gh-pages branch.
 
 The public Pages build succeeded. All eleven browser scenarios passed on the live site. A second performance pass addressed the cold arbitrary-point path observed on the network by issuing bounded concurrent archive reads. The [verification record](docs/VERIFICATION.md) separates local and public timings.
+
+## Persian name review
+
+The review ledger freezes the 1,823 whole labels previously classed as transcriptions at source commit `f51ee3c`. Screening included source spellings, alternate names, and English redirects against the bilingual Persian encyclopedia. Accepted entries cite a Persian publication and identify the historical or geographical referent. The mobile name register exposes the former label, search, outcome and citation. Only the register downloads the review ledger.
+
+The review documented 294 labels, including 241 corrections and 53 existing spellings. The remaining 1,529 keep the former display spelling. Follow-up priorities are the 114 entries with inconclusive candidates, followed by the 1,415 without a lead in the screened indexes. Source geometry and observation IDs are preserved. Two records in Ohio and Arizona prompted dating notes in the 1492 field guide. Local verification passed 18 model, content and name tests, seven geographic integration tests and 13 browser scenarios. [Review ledger](public/atlas/name-review.json)

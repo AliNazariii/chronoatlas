@@ -37,6 +37,7 @@ def reviewed():
 
 
 MANUAL = reviewed()
+AUDIT = json.loads((ATLAS / "name-review.json").read_text())
 WIKIDATA = {k.casefold(): v["fa"] for k, v in json.loads((HERE / "wikidata.json").read_text())["labels"].items()}
 DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 LETTERS = {"a":"ا","b":"ب","c":"ک","d":"د","e":"ِ","f":"ف","g":"گ","h":"ه","i":"ی",
@@ -147,7 +148,13 @@ def generate():
     for name in sorted(vocabulary()):
         key = name.strip().casefold()
         method = "editorial" if key in MANUAL else "wikidata" if key in WIKIDATA else "transcription"
-        fa = " ".join(render(name).split()).strip("– ")
+        # Reviewed whole labels never change the reading of a word in another name.
+        decision = AUDIT.get(name, {})
+        if decision.get("status") == "sourced":
+            method = "sourced"
+            fa = decision["fa"]
+        else:
+            fa = " ".join(render(name).split()).strip("– ")
         if not fa or any(ch.isalpha() and "ARABIC" not in unicodedata.name(ch, "") for ch in fa) or re.search(r"[0-9]", fa) or not re.search(r"[\u0600-\u06ff]", fa):
             raise ValueError(f"No usable Persian label for {name!r}: {fa!r}")
         data[name] = fa
