@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نام‌نامهٔ فارسی | کرونواطلس</title>
+<style>
+  :root { color-scheme:light; font:16px/1.85 Tahoma,Arial,sans-serif; color:#203b34; background:#f6f4eb }
+  * { box-sizing:border-box }
+  body { margin:0 auto; max-width:56rem; padding:2rem clamp(1.1rem,5vw,3rem) 4rem }
+  a { color:#165b49; text-underline-offset:.2em }
+  h1 { margin:.6em 0 .1em; font-size:clamp(2rem,5vw,3rem) }
+  p { margin:.3em 0 1em }
+  form { display:flex; flex-wrap:wrap; gap:.9em; margin:1.75em 0 .5em }
+  label { display:grid; gap:.25em; font-size:.9em }
+  label:first-child { flex:1 1 17rem }
+  input,select,button { font:inherit; border:1px solid #87978b; border-radius:.35em; background:#fffef9; color:inherit; padding:.45em .7em }
+  :focus-visible { outline:3px solid #a36924; outline-offset:2px }
+  button { cursor:pointer }
+  article { padding:1rem 0; border-top:1px solid #c9cbbb; overflow-wrap:anywhere }
+  article header { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 .7rem }
+  h2 { font-size:1.2em; margin:0 }
+  article bdi { color:#4b5953; font-family:system-ui,sans-serif; font-size:.95em; overflow-wrap:anywhere }
+  article p { margin:.25em 0 }
+  small { display:block; line-height:1.6 }
+  footer { margin-top:1.5em }
+</style>
+<main>
+  <a href="./">بازگشت به اطلس</a>
+  <h1>نام‌نامهٔ فارسی</h1>
+  <p>این فهرست نتیجهٔ بررسی ۱٬۸۲۳ عنوانی است که پیش‌تر با حرف‌نگاری یا ترکیب واژه‌ها نمایش داده می‌شدند. برای نام‌های تأییدشده، پیوند منبع و دلیل انتخاب را می‌توانید ببینید. در نام‌های چندبخشی گاهی منبع فارسی نام اصلی را ثبت کرده و قید جغرافیایی از خود نقشه آمده است.</p>
+  <form role="search">
+    <label>جست‌وجو در نام فارسی و املای منبع <input type="search" dir="auto" id="query"></label>
+    <label>نتیجهٔ بررسی
+      <select id="group">
+        <option value="all">همهٔ نام‌ها</option>
+        <option value="changed">اصلاح‌شده با منبع</option>
+        <option value="confirmed">تأیید نگارش پیشین</option>
+        <option value="unconfirmed">تطبیق تأیید نشد</option>
+        <option value="no-entry">شاهدی پیدا نشد</option>
+      </select>
+    </label>
+  </form>
+  <p role="status" id="count">در حال خواندن نام‌نامه…</p>
+  <div id="entries"></div>
+  <button type="button" id="more" hidden>نمایش نام‌های بیشتر</button>
+  <footer><a href="./atlas/name-review.json">دریافت دادهٔ کامل بررسی</a></footer>
+</main>
+<script type="module" src="./name-review.js"></script>
+</html>
